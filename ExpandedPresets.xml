@@ -3303,7 +3303,7 @@
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="marsh" />
                 <space />
-                <label text="A wetland covered with herbaceous (non-woody) vegetation like grasses and ferns." pl.text="Tereny podmokłe pokryte roślinnością zielną (nie zdrewwiałą), taką jak trawy i paprocie." />
+                <label text="A wetland covered with herbaceous (non-woody) vegetation like grasses and ferns." pl.text="Tereny podmokłe pokryte roślinnością zielną (nie zdrewniałą), taką jak trawy i paprocie." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
