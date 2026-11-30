@@ -6296,7 +6296,7 @@
                 <key key="emergency" value="life_ring" />
                 <space />
                 <reference ref="operator_ref" />
-                <combo key="support" text="Support" values="pole,pillar,wall_mounted,fence" values_context="mounting/support" />
+                <reference ref="support" />
                 <reference ref="color" />
                 <preset_link preset_name="Life Guard" text="Similar but different tags:" />
             </item>
