@@ -408,10 +408,10 @@
             <list_entry value="5" display_value="Non-degree tertiary education" pl.display_value="Kształcenie wyższe krótkiego cyklu" short_description="Corresponds to short-cycle tertiary programmes that are usually practically-based, occupation-specific and prepare students for the labour market. However they may also provide a pathway to other tertiary education programmes." pl.short_description="Odpowiada krótkometrażowym programom studiów wyższych, które są zwykle oparte na praktyce, specyficzne dla zawodu i przygotowują studentów do rynku pracy. Mogą one jednak również stanowić drogę do innych programów szkolnictwa wyższego." />
     </chunk>
     <chunk id="isced_6">
-            <list_entry value="6" display_value="Undergraduate level of tertiary education" pl.display_value="Studia pierwszego stopnia (licncjackie/inżynierskie)" short_description="Usually theoretically-based and provides intermediate academic and/or professional knowledge and skills leading to a first degree or equivalent qualification. They are typically informed by state of the art research and/or best professional practice." pl.short_description="Zwykle oparte na teorii i zapewniające średniozaawansowaną wiedzę akademicką i/lub zawodową oraz umiejętności prowadzące do uzyskania pierwszego stopnia lub równoważnych kwalifikacji. Zazwyczaj są bazowane na najnowocześniejszych badaniach i/lub najlepszej praktyce zawodowej." />
+            <list_entry value="6" display_value="Undergraduate level of tertiary education" pl.display_value="Studia pierwszego stopnia (licncjackie/inżynierskie)" short_description="Usually theoretically-based and provides intermediate academic and/or professional knowledge and skills leading to a first degree or equivalent qualification." pl.short_description="Zwykle oparte na teorii i zapewniające średniozaawansowaną wiedzę akademicką i/lub zawodową oraz umiejętności prowadzące do uzyskania pierwszego stopnia lub równoważnych kwalifikacji." />
     </chunk>
     <chunk id="isced_7">
-            <list_entry value="7" display_value="Masters level of tertiary education" pl.display_value="Studia drugiego stopnia (magisterskie)" short_description="Usually provides advanced academic and/or professional knowledge and skills, leading do a second degree or equivalent qualification. They may include substantial research elements but do not lead to the award of a doctoral qualification." pl.short_description="Zwykle zapewniają zaawansowaną wiedzę i umiejętności akademickie i/lub zawodowe, prowadząc do drugiego stopnia lub równoważnych kwalifikacji. Mogą zawierać istotne elementy badawcze, ale nie prowadzą do przyznania kwalifikacji doktorskich." />
+            <list_entry value="7" display_value="Masters level of tertiary education" pl.display_value="Studia drugiego stopnia (magisterskie)" short_description="Usually provides advanced academic and/or professional knowledge and skills, leading do a second degree or equivalent qualification." pl.short_description="Zwykle zapewniają zaawansowaną wiedzę i umiejętności akademickie i/lub zawodowe, prowadząc do drugiego stopnia lub równoważnych kwalifikacji." />
     </chunk>
     <chunk id="isced_8">
             <list_entry value="8" display_value="Doctoral level of tertiary education" pl.display_value="Studia trzeciego stopnia (doktoranckie)" short_description="Leads to the award of an advanced research qualification. They usually conclude with the submission and defense of a publishable research paper." pl.short_description="Prowadzi do przyznania zaawansowanej kwalifikacji badawczej. Zwykle kończą się przedłożeniem i obroną opublikowanego artykułu badawczego (doktoratu)." />
@@ -5982,10 +5982,12 @@
                 <space />
                 <reference ref="name_operator_oh_wheelchair" />
                 <reference ref="min_max_age" />
-                <check key="nursery" text="Nursery" pl.text="Żłobek" disable_off="true" />
-                <check key="preschool" text="Preschool" pl.text="Przedszkole" disable_off="true" />
-                <check key="after_school" text="After-school" pl.text="Świetlica/Zajęcia pozaszkolne" disable_off="true" />
-                <combo key="isced:level" text="ISCED level" >
+                <checkgroup columns="3">
+                    <check key="nursery" text="Nursery" pl.text="Żłobek" disable_off="true" />
+                    <check key="preschool" text="Preschool" pl.text="Przedszkole" disable_off="true" />
+                    <check key="after_school" text="After-school" pl.text="Świetlica/Zajęcia pozaszkolne" disable_off="true" />
+                </checkgroup>
+                <combo key="isced:level" text="ISCED level" default="0" >
                     <reference ref="isced_0" />
                 </combo>
                 <reference ref="school_common" />
@@ -5998,7 +6000,7 @@
                 <space />
                 <reference ref="name_operator_oh_wheelchair" />
                 <reference ref="min_age" />
-                <multiselect key="isced:level" text="ISCED level" rows="3" >
+                <multiselect key="isced:level" text="ISCED level" rows="1" >
                     <reference ref="isced_0" />
                     <reference ref="isced_1" />
                     <reference ref="isced_2" />
@@ -6014,7 +6016,7 @@
                 <key key="amenity" value="college" />
                 <space />
                 <reference ref="name_operator_oh_wheelchair" />
-                <multiselect key="isced:level" text="ISCED level" rows="3" >
+                <multiselect key="isced:level" text="ISCED level" rows="1" >
                     <reference ref="isced_3" />
                     <reference ref="isced_4" />
                     <reference ref="isced_5" />
@@ -6030,7 +6032,7 @@
                 <key key="amenity" value="university" />
                 <space />
                 <reference ref="name_operator_oh_wheelchair" />
-                <multiselect key="isced:level" text="ISCED level" rows="3" >
+                <multiselect key="isced:level" text="ISCED level" rows="1" >
                     <reference ref="isced_4" />
                     <reference ref="isced_5" />
                     <reference ref="isced_6" />
