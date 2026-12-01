@@ -202,6 +202,9 @@
         <reference ref="material" />
         <reference ref="color" />
     </chunk>
+    <chunk id="area">
+        <check key="area" text="Area" disable_off="true" />
+    </chunk>
     <chunk id="layer">
         <combo key="layer" text="Layer" values="5,4,3,2,1,-1,-2,-3,-4,-5" length="3" values_sort="false" />
     </chunk>
@@ -1760,7 +1763,7 @@
                 <optional>
                     <reference ref="layer" />
                     <reference ref="surface_smoothness" />
-                    <check key="area" text="Area" />
+                    <reference ref="area" />
                     <reference ref="highway_yesno_incline" />
                     <reference ref="lit_common_no_times" />
                     <reference ref="width" />
@@ -2729,6 +2732,7 @@
                 <reference ref="optional_height" />
                 <combo key="wall" text="Type" values="brick,castle_wall,concrete,dry_stone,flood_wall,noise_barrier,seawall,stone" values_searchable="true" />
                 <reference ref="material" />
+                <reference ref="area" />
             </item>
             <item name="City Wall" icon="presets/barrier/city_wall.svg" type="way,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:barrier=city_wall" />
@@ -2736,6 +2740,7 @@
                 <reference ref="optional_height" />
                 <check key="two_sided" text="Two-sided" disable_off="true" />
                 <reference ref="material" />
+                <reference ref="area" />
             </item>
             <item name="Retaining Wall" icon="presets/barrier/retaining_wall.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:barrier=retaining_wall" />
@@ -3139,8 +3144,11 @@
                 <link wiki="Tag:man_made=breakwater" />
                 <key key="man_made" value="breakwater" />
                 <space />
-                <reference ref="ref" />
                 <reference ref="name_alt_old" />
+                <reference ref="ref" />
+                <space />
+                <reference ref="material" />
+                <reference ref="area" />
             </item>
             <separator />
             <item name="Culvert" icon="presets/transport/passage/tunnel_culvert.svg" type="way" preset_name_label="true">
@@ -4494,8 +4502,7 @@
                 <key key="public_transport" value="station" />
                 <space />
                 <reference ref="name_alt_old" />
-                <check key="area" text="Area" disable_off="true" />
-                <check key="building" text="Building" disable_off="true" />
+                <reference ref="area" />
                 <reference ref="operator" />
                 <text key="network" text="Network" />
                 <preset_link preset_name="Train station" />
@@ -4621,7 +4628,7 @@
                 <space />
                 <text key="ref" text="Reference (track number)" />
                 <reference ref="width" />
-                <check key="area" text="Area" />
+                <reference ref="area" />
             </item>
             <item name="Railway Platform Edge" icon="presets/transport/platform_rail.svg" type="way" preset_name_label="true">
                 <link wiki="Tag:railway=platform_edge" />
@@ -4656,7 +4663,7 @@
                 <space />
                 <text key="ref" text="Reference (track number)" />
                 <reference ref="width" />
-                <check key="area" text="Area" />
+                <reference ref="area" />
                 <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
             </item>
         </group>
@@ -6820,7 +6827,7 @@
                 <reference ref="name_operator_oh_wheelchair" />
                 <multiselect key="sport" text="Sport" values="athletics;cycling;dog_racing;equestrian;horse_racing;running;roller_skating;ice_skating" values_context="sport" />
                 <reference ref="surface" />
-                <check key="area" text="Area" />
+                <reference ref="area" />
             </item>
             <group name="Golf" icon="presets/sport/golf/golf.svg">
                 <item name="Golf Course" icon="presets/sport/golf/golf.svg" type="node,closedway,multipolygon" preset_name_label="true">
