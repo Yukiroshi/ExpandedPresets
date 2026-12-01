@@ -3307,7 +3307,7 @@
                 <reference ref="name_alt_old" />
             </item>
         </group>
-        <group name="Wetlands" pl.name="Tereny podmokłe" >
+        <group name="Wetlands" pl.name="Tereny podmokłe" de.name="Feuchtgebiete" >
             <item name="Wetland" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true" match_expression="natural=wetland -wetland:">
                 <link wiki="Tag:natural=wetland" />
                 <key key="natural" value="wetland" />
@@ -3316,29 +3316,29 @@
                 <space />
                 <reference ref="name_alt_old" />
                 <combo key="wetland" text="Type" values_searchable="true" >
-                    <list_entry value="marsh" display_value="Marsh" pl.display_value="Bagno trawiaste" short_description="A wetland covered with herbaceous (non-woody) vegetation like grasses and ferns." pl.short_description="Tereny podmokłe pokryte roślinnością zielną (nie zdrewniałą), taką jak trawy i paprocie." />
-                    <list_entry value="reedbed" display_value="Reedbed" pl.display_value="Szuwary" short_description="A flooded area dominated by tall non-woody plants (reeds, bulrushes) that has low visibility and is difficult to walk through." pl.short_description="Szuwary, zalany obszar zdominowany przez wysokie, niedrzewiaste rośliny (trzciny, sitowia)." />
-                    <list_entry value="wet_meadow" display_value="Wet meadow" pl.display_value="Podmokła łąka" short_description="A semi-wet meadow that is saturated with water much of the year. Can be caused by poor drainage or receiving large amounts of rain water or melted snow." pl.short_description="Półmokra łąka nasycona wodą przez większą część roku. Może to być spowodowane słabym odwodnieniem, dużą ilością wody deszczowej, wiosennymi roztopami." />
-                    <list_entry value="bog" display_value="Bog" pl.display_value="Torfowisko wysokie" short_description="Peat-filled depressions that receive their water and nutrients from rainfall. They are frequently covered in shrubs rooted in the sphagnum moss and peat." pl.short_description="Kwaśne torfowisko, które pozyskuje wodę z opadów, przez co jest ubogie w składniki pokarmowe. Występują: mchy, turzyce, rosiczka." />
-                    <list_entry value="fen" display_value="Fen" pl.display_value="Torfowisko niskie" short_description="Groundwater-fed, peat-forming wetlands covered by grasses, sedges, reeds, and wildflowers." pl.short_description="Zajmuje zagłębienia terenu, szczególnie doliny rzeczne i jest zasilane wodami powierzchniowymi i gruntowymi, zwykle bogatymi w biogeny." />
-                    <list_entry value="string_bog" display_value="String bog (aapa)" pl.display_value="Torfowisko aapa" short_description="Bog consisting of slightly elevated ridges and islands, with woody plants, alternating with flat, wet sedge mat areas." pl.short_description="Torfowisko składające się z lekko podwyższonych grzbietów i wysp, z roślinami drzewiastymi, na przemian z płaskimi, wilgotnymi obszarami maty turzycowej." />
-                    <list_entry value="swamp" display_value="Swamp" pl.display_value="Bagno zadrzewione" short_description="A flooded area of woody vegetation, such as trees or shrubs." pl.short_description="Zalany obszar roślinności drzewiastej, takiej jak drzewa lub krzewy." />
-                    <list_entry value="dambo" display_value="Dambo" pl.display_value="Dambo" short_description="A type of seasonal wetland with river-like branching forms, found in high-rainfall plateaus in southern and eastern Africa." pl.short_description="Rodzaj sezonowych terenów podmokłych z rzecznymi formami rozgałęzień, występujących na płaskowyżach o dużych opadach deszczu w południowej i wschodniej Afryce." />
-                    <list_entry value="tidalflat" display_value="Tidalflat" pl.display_value="Równia pływowa" short_description="An area flooded by tides, composed of bare mud, sand or similar sediments." pl.short_description="Obszary regularnie poddawane pływom morskim, złożone z mulistego błota i podobnych osadów." />
-                    <list_entry value="saltmarsh" display_value="Saltmarsh" pl.display_value="Mokradło słonowodne" short_description="A coastal marsh exposed to flood tides, therefore characterized by herbaceous particularly adapted to saline environments." pl.short_description="Nadmorskie mokradła słonowodne, okresowo zalewane wodą, charakteryzują się roślinnością niedrzewiastą tolerancyjną na zasolenie." />
-                    <list_entry value="mangrove" display_value="Mangrove" pl.display_value="Namorzyny" short_description="A salt-tolerant forest, forming along tropical coasts. Similar to a swamp, but with seawater. Generally extends over the sea beyond the coastline." pl.short_description="Namorzyny, lasy mangrowe, tworzące formację roślinną wzdłuż tropikalnych wybrzeży." />
+                    <list_entry value="marsh" display_value="Marsh" pl.display_value="Bagno trawiaste" de.display_value="Offener Sumpf" short_description="A wetland covered with herbaceous (non-woody) vegetation like grasses and ferns." pl.short_description="Tereny podmokłe pokryte roślinnością zielną (nie zdrewniałą), taką jak trawy i paprocie." de.short_description="Ein Feuchtgebiet, das mit krautiger (nicht verholzter) Vegetation wie Gräsern und Farnen bewachsen ist." />
+                    <list_entry value="reedbed" display_value="Reedbed" pl.display_value="Szuwary" de.display_value="Röhricht" short_description="A flooded area dominated by tall non-woody plants (reeds, bulrushes) that has low visibility and is difficult to walk through." pl.short_description="Zalany obszar zdominowany przez wysokie, niedrzewiaste rośliny (trzciny, sitowia), ma słabą widoczność i jest trudny do przejścia." de.short_description="Ein überschwemmtes Gebiet, das von hohen, nicht verholzten Pflanzen (Schilf, Binsen) dominiert wird, in dem die Sicht schlecht ist und das schwer zu durchqueren ist." />
+                    <list_entry value="wet_meadow" display_value="Wet meadow" pl.display_value="Podmokła łąka" de.display_value="Feuchtwiesen" short_description="A semi-wet meadow that is saturated with water much of the year. Can be caused by poor drainage or receiving large amounts of rain water or melted snow." pl.short_description="Półmokra łąka nasycona wodą przez większą część roku. Może to być spowodowane słabym odwodnieniem, dużą ilością wody deszczowej, wiosennymi roztopami." de.short_description="Eine halbfeuchte Wiese, die einen Großteil des Jahres über mit Wasser gesättigt ist. Dies kann durch schlechte Entwässerung oder durch große Mengen an Regenwasser oder Schneeschmelze verursacht werden." />
+                    <list_entry value="bog" display_value="Bog" pl.display_value="Torfowisko wysokie" de.display_value="Hochmoore" short_description="Peat-filled depressions that receive their water and nutrients from rainfall. They are frequently covered in shrubs rooted in the sphagnum moss and peat." pl.short_description="Kwaśne torfowisko, które pozyskuje wodę z opadów, przez co jest ubogie w składniki pokarmowe. Występują: mchy, turzyce, rosiczka." de.short_description="Mit Torf gefüllte Senken, die ihr Wasser und ihre Nährstoffe aus Niederschlägen beziehen. Sie sind häufig mit Sträuchern bewachsen, deren Wurzeln im Sphagnummoos und im Torf verankert sind." />
+                    <list_entry value="fen" display_value="Fen" pl.display_value="Torfowisko niskie" de.display_value="Niedermoore" short_description="Groundwater-fed, peat-forming wetlands covered by grasses, sedges, reeds, and wildflowers." pl.short_description="Zajmuje zagłębienia terenu, szczególnie doliny rzeczne i jest zasilane wodami powierzchniowymi i gruntowymi, zwykle bogatymi w biogeny." de.short_description="Durch Grundwasser gespeiste, torfbildende Feuchtgebiete, die mit Gräsern, Seggen, Schilf und Wildblumen bewachsen sind." />
+                    <list_entry value="string_bog" display_value="String bog (aapa)" pl.display_value="Torfowisko aapa" de.display_value="Strangmoore" short_description="Bog consisting of slightly elevated ridges and islands, with woody plants, alternating with flat, wet sedge mat areas." pl.short_description="Torfowisko składające się z lekko podwyższonych grzbietów i wysp, z roślinami drzewiastymi, na przemian z płaskimi, wilgotnymi obszarami maty turzycowej." de.short_description="Moor, bestehend aus leicht erhöhten Rücken und Inseln mit Gehölzen, die sich mit flachen, feuchten Seggenmatten abwechseln." />
+                    <list_entry value="swamp" display_value="Swamp" pl.display_value="Bagno zadrzewione" de.display_value="Staunasse Wälder" short_description="A flooded area of woody vegetation, such as trees or shrubs." pl.short_description="Zalany obszar roślinności drzewiastej, takiej jak drzewa lub krzewy." de.short_description="Ein überschwemmtes Gebiet mit Gehölzvegetation, wie beispielsweise Bäumen oder Sträuchern." />
+                    <list_entry value="dambo" display_value="Dambo" pl.display_value="Dambo" de.display_value="Dambo" short_description="A type of seasonal wetland with river-like branching forms, found in high-rainfall plateaus in southern and eastern Africa." pl.short_description="Rodzaj sezonowych terenów podmokłych z rzecznymi formami rozgałęzień, występujących na płaskowyżach o dużych opadach deszczu w południowej i wschodniej Afryce." de.short_description="Eine Art saisonales Feuchtgebiet mit flussartigen Verzweigungen, das auf regenreichen Hochebenen im südlichen und östlichen Afrika vorkommt." />
+                    <list_entry value="tidalflat" display_value="Tidalflat" pl.display_value="Równia pływowa" de.display_value="Watt" short_description="An area flooded by tides, composed of bare mud, sand or similar sediments." pl.short_description="Obszary regularnie poddawane pływom morskim, złożone z mulistego błota i podobnych osadów." de.short_description="Ein von Gezeiten überflutetes Gebiet, das aus nacktem Schlamm, Sand oder ähnlichen Sedimenten besteht." />
+                    <list_entry value="saltmarsh" display_value="Saltmarsh" pl.display_value="Mokradło słonowodne" de.display_value="Salzwiese" short_description="A coastal marsh exposed to flood tides, therefore characterized by herbaceous particularly adapted to saline environments." pl.short_description="Nadmorskie mokradła słonowodne, okresowo zalewane wodą, charakteryzują się roślinnością niedrzewiastą tolerancyjną na zasolenie." de.short_description="Ein Küstenfeuchtgebiet, das Flutwellen ausgesetzt ist und sich daher durch krautige Pflanzen auszeichnet, die besonders an salzhaltige Lebensräume angepasst sind." />
+                    <list_entry value="mangrove" display_value="Mangrove" pl.display_value="Namorzyny" de.display_value="Mangrove" short_description="A salt-tolerant forest, forming along tropical coasts. Similar to a swamp, but with seawater. Generally extends over the sea beyond the coastline." pl.short_description="Namorzyny, lasy mangrowe, tworzące formację roślinną wzdłuż tropikalnych wybrzeży." de.short_description="Ein salztoleranter Wald, der sich entlang tropischer Küsten bildet. Ähnlich wie ein Sumpf, jedoch mit Meerwasser. Er erstreckt sich in der Regel über das Meer hinaus bis über die Küstenlinie hinaus." />
                 </combo>
                 <reference ref="tidal" />
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
             <separator />
-            <item name="Marsh" pl.name="Bagno trawiaste" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Marsh" pl.name="Bagno trawiaste" de.name="Offener Sumpf" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=marsh" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="marsh" />
                 <space />
-                <label text="A wetland covered with herbaceous (non-woody) vegetation like grasses and ferns." pl.text="Tereny podmokłe pokryte roślinnością zielną (nie zdrewniałą), taką jak trawy i paprocie." />
+                <label text="A wetland covered with herbaceous (non-woody) vegetation like grasses and ferns." pl.text="Tereny podmokłe pokryte roślinnością zielną (nie zdrewniałą), taką jak trawy i paprocie." de.text="Ein Feuchtgebiet, das mit krautiger (nicht verholzter) Vegetation wie Gräsern und Farnen bewachsen ist." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3346,12 +3346,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Reedbed" pl.name="Szuwary" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Reedbed" pl.name="Szuwary" de.name="Röhricht" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=reedbed" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="reedbed" />
                 <space />
-                <label text="A flooded area dominated by tall non-woody plants (reeds, bulrushes) that has low visibility and is difficult to walk through." pl.text="Szuwary, zalany obszar zdominowany przez wysokie, niedrzewiaste rośliny (trzciny, sitowia)." />
+                <label text="A flooded area dominated by tall non-woody plants (reeds, bulrushes) that has low visibility and is difficult to walk through." pl.text="Zalany obszar zdominowany przez wysokie, niedrzewiaste rośliny (trzciny, sitowia), ma słabą widoczność i jest trudny do przejścia" de.text="Ein überschwemmtes Gebiet, das von hohen, nicht verholzten Pflanzen (Schilf, Binsen) dominiert wird, in dem die Sicht schlecht ist und das schwer zu durchqueren ist." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3359,12 +3359,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Wet Meadow" pl.name="Podmokła łąka" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Wet Meadow" pl.name="Podmokła łąka" de.name="Feuchtwiesen" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=wet_meadow" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="wet_meadow" />
                 <space />
-                <label text="A semi-wet meadow that is saturated with water much of the year. Can be caused by poor drainage or receiving large amounts of rain water or melted snow." pl.text="Półmokra łąka nasycona wodą przez większą część roku. Może to być spowodowane słabym odwodnieniem, dużą ilością wody deszczowej, wiosennymi roztopami." />
+                <label text="A semi-wet meadow that is saturated with water much of the year. Can be caused by poor drainage or receiving large amounts of rain water or melted snow." pl.text="Półmokra łąka nasycona wodą przez większą część roku. Może to być spowodowane słabym odwodnieniem, dużą ilością wody deszczowej, wiosennymi roztopami." de.text="Eine halbfeuchte Wiese, die einen Großteil des Jahres über mit Wasser gesättigt ist. Dies kann durch schlechte Entwässerung oder durch große Mengen an Regenwasser oder Schneeschmelze verursacht werden." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3372,12 +3372,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Bog" pl.name="Torfowisko wysokie" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Bog" pl.name="Torfowisko wysokie" de.name="Hochmoore" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=bog" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="bog" />
                 <space />
-                <label text="Peat-filled depressions that receive their water and nutrients from rainfall. They are frequently covered in shrubs rooted in the sphagnum moss and peat." pl.text="Kwaśne torfowisko, które pozyskuje wodę z opadów, przez co jest ubogie w składniki pokarmowe. Występują: mchy, turzyce, rosiczka." />
+                <label text="Peat-filled depressions that receive their water and nutrients from rainfall. They are frequently covered in shrubs rooted in the sphagnum moss and peat." pl.text="Kwaśne torfowisko, które pozyskuje wodę z opadów, przez co jest ubogie w składniki pokarmowe. Występują: mchy, turzyce, rosiczka." de.text="Mit Torf gefüllte Senken, die ihr Wasser und ihre Nährstoffe aus Niederschlägen beziehen. Sie sind häufig mit Sträuchern bewachsen, deren Wurzeln im Sphagnummoos und im Torf verankert sind." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3385,12 +3385,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Fen" pl.name="Torfowisko niskie" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Fen" pl.name="Torfowisko niskie" de.name="Niedermoore" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=fen" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="fen" />
                 <space />
-                <label text="Groundwater-fed, peat-forming wetlands covered by grasses, sedges, reeds, and wildflowers." pl.text="Zajmuje zagłębienia terenu, szczególnie doliny rzeczne i jest zasilane wodami powierzchniowymi i gruntowymi, zwykle bogatymi w biogeny." />
+                <label text="Groundwater-fed, peat-forming wetlands covered by grasses, sedges, reeds, and wildflowers." pl.text="Zajmuje zagłębienia terenu, szczególnie doliny rzeczne i jest zasilane wodami powierzchniowymi i gruntowymi, zwykle bogatymi w biogeny." de.text="Durch Grundwasser gespeiste, torfbildende Feuchtgebiete, die mit Gräsern, Seggen, Schilf und Wildblumen bewachsen sind." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3398,12 +3398,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="String Bog (Aapa)" pl.name="Torfowisko aapa" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="String Bog (Aapa)" pl.name="Torfowisko aapa" de.name="Strangmoore" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=string_bog" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="string_bog" />
                 <space />
-                <label text="Bog consisting of slightly elevated ridges and islands, with woody plants, alternating with flat, wet sedge mat areas." pl.text="Torfowisko składające się z lekko podwyższonych grzbietów i wysp, z roślinami drzewiastymi, na przemian z płaskimi, wilgotnymi obszarami maty turzycowej." />
+                <label text="Bog consisting of slightly elevated ridges and islands, with woody plants, alternating with flat, wet sedge mat areas." pl.text="Torfowisko składające się z lekko podwyższonych grzbietów i wysp, z roślinami drzewiastymi, na przemian z płaskimi, wilgotnymi obszarami maty turzycowej." de.text="Moor, bestehend aus leicht erhöhten Rücken und Inseln mit Gehölzen, die sich mit flachen, feuchten Seggenmatten abwechseln." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3411,12 +3411,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Swamp" pl.name="Bagno zadrzewione" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Swamp" pl.name="Bagno zadrzewione" de.name="Staunasse Wälder" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=swamp" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="swamp" />
                 <space />
-                <label text="A flooded area of woody vegetation, such as trees or shrubs." pl.text="Zalany obszar roślinności drzewiastej, takiej jak drzewa lub krzewy." />
+                <label text="A flooded area of woody vegetation, such as trees or shrubs." pl.text="Zalany obszar roślinności drzewiastej, takiej jak drzewa lub krzewy." de.text="Ein überschwemmtes Gebiet mit Gehölzvegetation, wie beispielsweise Bäumen oder Sträuchern." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3424,12 +3424,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Dambo" pl.name="Dambo" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Dambo" pl.name="Dambo" de.name="Dambo" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=dambo" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="dambo" />
                 <space />
-                <label text="A type of seasonal wetland with river-like branching forms, found in high-rainfall plateaus in southern and eastern Africa." pl.text="Rodzaj sezonowych terenów podmokłych z rzecznymi formami rozgałęzień, występujących na płaskowyżach o dużych opadach deszczu w południowej i wschodniej Afryce." />
+                <label text="A type of seasonal wetland with river-like branching forms, found in high-rainfall plateaus in southern and eastern Africa." pl.text="Rodzaj sezonowych terenów podmokłych z rzecznymi formami rozgałęzień, występujących na płaskowyżach o dużych opadach deszczu w południowej i wschodniej Afryce." de.text="Eine Art saisonales Feuchtgebiet mit flussartigen Verzweigungen, das auf regenreichen Hochebenen im südlichen und östlichen Afrika vorkommt." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3438,12 +3438,12 @@
                 <reference ref="managed" />
             </item>
             <separator/>
-            <item name="Tidalflat" pl.name="Równia pływowa" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Tidalflat" pl.name="Równia pływowa" de.name="Watt" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=tidalflat" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="tidalflat" />
                 <space />
-                <label text="An area flooded by tides, composed of bare mud, sand or similar sediments." pl.text="Obszary regularnie poddawane pływom morskim, złożone z mulistego błota i podobnych osadów." />
+                <label text="An area flooded by tides, composed of bare mud, sand or similar sediments." pl.text="Obszary regularnie poddawane pływom morskim, złożone z mulistego błota i podobnych osadów." de.text="Ein von Gezeiten überflutetes Gebiet, das aus nacktem Schlamm, Sand oder ähnlichen Sedimenten besteht." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3451,12 +3451,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Saltmarsh" pl.name="Mokradło słonowodne" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Saltmarsh" pl.name="Mokradło słonowodne" de.name="Salzwiese" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=saltmarsh" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="saltmarsh" />
                 <space />
-                <label text="A coastal marsh exposed to flood tides, therefore characterized by herbaceous particularly adapted to saline environments." pl.text="Nadmorskie mokradła słonowodne, okresowo zalewane wodą, charakteryzują się roślinnością niedrzewiastą tolerancyjną na zasolenie." />
+                <label text="A coastal marsh exposed to flood tides, therefore characterized by herbaceous particularly adapted to saline environments." pl.text="Nadmorskie mokradła słonowodne, okresowo zalewane wodą, charakteryzują się roślinnością niedrzewiastą tolerancyjną na zasolenie." de.text="Ein Küstenfeuchtgebiet, das Flutwellen ausgesetzt ist und sich daher durch krautige Pflanzen auszeichnet, die besonders an salzhaltige Lebensräume angepasst sind." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -3464,12 +3464,12 @@
                 <reference ref="seasonal" />
                 <reference ref="managed" />
             </item>
-            <item name="Mangrove" pl.name="Namorzyny" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
+            <item name="Mangrove" pl.name="Namorzyny" de.name="Mangrove" icon="presets/landuse/wetland.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:wetland=mangrove" />
                 <key key="natural" value="wetland" />
                 <key key="wetland" value="mangrove" />
                 <space />
-                <label text="A salt-tolerant forest, forming along tropical coasts. Similar to a swamp, but with seawater. Generally extends over the sea beyond the coastline." pl.text="Namorzyny, lasy mangrowe, tworzące formację roślinną wzdłuż tropikalnych wybrzeży." />
+                <label text="A salt-tolerant forest, forming along tropical coasts. Similar to a swamp, but with seawater. Generally extends over the sea beyond the coastline." pl.text="Namorzyny, lasy mangrowe, tworzące formację roślinną wzdłuż tropikalnych wybrzeży." de.text="Ein salztoleranter Wald, der sich entlang tropischer Küsten bildet. Ähnlich wie ein Sumpf, jedoch mit Meerwasser. Er erstreckt sich in der Regel über das Meer hinaus bis über die Küstenlinie hinaus." />
                 <space />
                 <reference ref="name_alt_old" />
                 <space />
@@ -4294,7 +4294,7 @@
                     <check key="service:bicycle:chain_tool" text="Chain tool" />
                 </optional>
             </item>
-            <item name="Cyclist Waiting Aid" pl.name="Wsparcie przy czekaniu rowerzysty" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/bicycle-ride.svg" type="node" preset_name_label="true">
+            <item name="Cyclist Waiting Aid" pl.name="Podpora przy czekaniu" de.name="Wartehilfen" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/bicycle-ride.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:highway=cyclist_waiting_aid" />
                 <key key="highway" value="cyclist_waiting_aid" />
                 <space />
@@ -4308,7 +4308,7 @@
                 <space />
                 <reference ref="material_color" />
             </item>
-            <item name="Bicycle Tube Machine" pl.name="Automat sprzedający dętki" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/vending-machine.svg" type="node" preset_name_label="true">
+            <item name="Bicycle Tube Machine" pl.name="Automat sprzedający dętki" de.name="Automat für Fahrradschläuche" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/vending-machine.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:vending=bicycle_tube" />
                 <key key="amenity" value="vending_machine" />
                 <space />
