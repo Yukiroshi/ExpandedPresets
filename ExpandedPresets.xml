@@ -2690,10 +2690,10 @@
                 <key key="barrier" value="hedge" />
                 <space />
                 <reference ref="leaf" />
-                <optional>
-                    <reference ref="genus_species_taxon" />
-                    <reference ref="height" />
-                </optional>
+                <reference ref="genus_species_taxon" />
+                <space />
+                <reference ref="height" />
+                <preset_link preset_name="Species Wiki" />
             </item>
             <item name="Fence" icon="presets/barrier/fence.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:barrier=fence" />
@@ -10781,7 +10781,7 @@
                     <space />
                     <reference ref="historic" />
                     <space />
-                    <combo key="heritage" values="2" text="Heritage Class" pl.text="Klasa dziedzictwa" de.text="Einstufung des Denkmals" fr.text="La classification" nl.text="classificatie" display_values="Rijksdienst voor het Cultureel Erfgoed" default="2" use_last_as_default="force" />
+                    <combo key="heritage" values="2" text="Heritage Class" pl.text="Klasa dziedzictwa" de.text="Einstufung des Denkmals" fr.text="La classification" nl.text="Classificatie" display_values="Rijksdienst voor het Cultureel Erfgoed" default="2" use_last_as_default="force" />
                     <space />
                     <combo key="heritage:operator" text="Heritage operator" pl.text="Zarządca dziedzictwa" de.text="Landesdenkmalbehörde" fr.text="Opérateur patrimoine" nl.text="Erfgoed operator" values="rce" default="rce" use_last_as_default="force" match="keyvalue!" />
                     <text key="ref:rce" text="Reference number" pl.text="Numer referencyjny" de.text="Nummer in der Denkmalliste" nl.text="Referentienummer" fr.text="Numéro de référence" />
@@ -13318,18 +13318,16 @@
         <group name="Nature" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg">
             <item name="Shrub" icon="presets/landmark/shrub.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=shrub" />
-                <label text="A single shrub." />
                 <key key="natural" value="shrub" />
+                <label text="A single shrub." />
                 <space />
+                <reference ref="genus_species_taxon" />
                 <space />
-                <optional>
-                    <reference ref="genus_species_taxon" />
-                    <space />
-                    <reference ref="height" />
-                    <space />
-                    <reference ref="name_alt_old" />
-                    <reference ref="start_date" />
-                </optional>
+                <reference ref="height" />
+                <space />
+                <reference ref="name_alt_old" />
+                <reference ref="start_date" />
+                <preset_link preset_name="Species Wiki" />
                 <preset_link preset_name="Shrubbery" text="Similar but different tags:" />
             </item>
             <item name="Tree Stump" pl.name="Pień drzewa" de.name="Baumstumpf" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-stump.svg" type="node" preset_name_label="true">
@@ -13363,6 +13361,7 @@
                 <reference ref="name_alt_old" />
                 <text key="start_date" text="Start of growth" pl.text="Początek rozwoju drzewa" />
                 <check key="dead" text="Dead tree" pl.text="Martwe drzewo" disable_off="true" />
+                <preset_link preset_name="Species Wiki" />
             </item>
             <item name="Tree Row" icon="presets/landmark/tree_row.svg" type="way" preset_name_label="true">
                 <link wiki="Tag:natural=tree_row" />
@@ -13374,6 +13373,7 @@
                 <reference ref="genus_species_taxon" />
                 <space />
                 <reference ref="height" />
+                <preset_link preset_name="Species Wiki" />
             </item>
             <item name="Shrubbery" icon="presets/landmark/shrubbery.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=shrubbery" />
@@ -13392,6 +13392,7 @@
                 <reference ref="leaf" />
                 <space />
                 <reference ref="genus_species_taxon" />
+                <preset_link preset_name="Species Wiki" />
                 <preset_link preset_name="Shrub" text="Similar but different tags:" />
             </item>
             <separator />
@@ -13576,6 +13577,7 @@
                 <space />
                 <reference ref="leaf" />
                 <reference ref="genus_species_taxon" />
+                <preset_link preset_name="Species Wiki" />
             </item>
             <item name="Salt Pond" icon="presets/landuse/salt_pond.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:landuse=salt_pond" />
@@ -13600,10 +13602,9 @@
                 <link wiki="Tag:landuse=flowerbed" />
                 <key key="landuse" value="flowerbed" />
                 <space />
-                <optional>
-                    <reference ref="operator" />
-                    <reference ref="genus_species_taxon" />
-                </optional>
+                <reference ref="operator" />
+                <reference ref="genus_species_taxon" />
+                <preset_link preset_name="Species Wiki" />
                 <preset_link preset_name="Garden" text="Similar but different tags:" />
             </item>
             <item name="Planter" icon="presets/misc/planter.svg" type="closedway,multipolygon" preset_name_label="true">
@@ -13956,36 +13957,26 @@
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
             <separator />
-            <item name="Architect Wiki" pl.name="Wiki architekta" icon="FIXME" preset_name_label="true">
-                <link wiki="Key:architect" />
-                <label text="Specifies whoever architected the object." pl.text="Określa, kto zaprojektował ten obiekt." />
+            <item name="Name etymology Wiki" pl.name="Wiki pochodzenia nazwy" de.name="Wiki zur Herkunft des Namens" icon="FIXME" preset_name_label="true">
+                <link wiki="Key:name:etymology" />
+                <label text="Specifies the name etymology of the feature (where the name comes from)." pl.text="Określa pochodzenie nazwy obiektu." />
                 <space />
-                <text key="architect" text="Architect" pl.text="Architekt" match="key" />
-                <text key="architect:wikipedia" text="Architect Wikipedia" pl.text="Wikipedia architekta" match="key" />
-                <text key="architect:wikidata" text="Architect Wikidata" pl.text="Wikidata architekta" match="key" />
-                <text key="architect:wikimedia_commons" text="Architect Wikimedia" pl.text="Wikimedia architekta" match="key" />
-                <space />
-                <reference ref="wikipedia_wikidata_wikimedia" />
-            </item>
-            <item name="Artist Wiki" pl.name="Wiki artysty" icon="FIXME" preset_name_label="true">
-                <link wiki="Key:artist_name" />
-                <label text="Specifies whoever created the piece of art." pl.text="Określa, kto stworzył dzieło sztuki." />
-                <space />
-                <text key="artist_name" text="Artist Name" match="key" />
-                <text key="artist:wikipedia" text="Artist Wikipedia" pl.text="Wikipedia artysty" match="key" />
-                <text key="artist:wikidata" text="Artist Wikidata" pl.text="Wikidata artysty" match="key" />
-                <text key="artist:wikimedia_commons" text="Artist Wikimedia" pl.text="Wikimedia artysty" match="key" />
+                <reference ref="name" />
+                <text key="name:etymology" text="Name etymology" pl.text="Pochodzenie nazwy" de.text="Namensherkunft" match="key" />
+                <text key="name:etymology:wikipedia" text="Name etymology Wikipedia" pl.text="Wikipedia pochodzenia nazwy" de.text="Namensherkunft Wikipedia" match="key" />
+                <text key="name:etymology:wikidata" text="Name etymology Wikidata" pl.text="Wikidata pochodzenia nazwy" de.text="Namensherkunft Wikidata" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
-            <item name="Subject Wiki" pl.name="Wiki podmiotu" icon="FIXME" preset_name_label="true">
+            <separator />
+            <item name="Subject Wiki" pl.name="Wiki podmiotu" de.name="Subjekt Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:subject" />
                 <label text="Specifies the subject that the feature is about (explains, commemorates, symbolizes, etc.)." pl.text="Określa podmiot lub temat, o którym jest obiekt (wyjaśnia, upamiętnia, symbolizuje itp.)." />
                 <space />
-                <text key="subject" text="Subject" pl.text="Podmiot" match="key" />
-                <text key="subject:wikipedia" text="Subject Wikipedia" pl.text="Wikipedia podmiotu" match="key" />
-                <text key="subject:wikidata" text="Subject Wikidata" pl.text="Wikidata podmiotu" match="key" />
-                <text key="subject:wikimedia_commons" text="Subject Wikimedia" pl.text="Wikimedia podmiotu" match="key" />
+                <text key="subject" text="Subject" pl.text="Podmiot" de.text="Subjekt" match="key" />
+                <text key="subject:wikipedia" text="Subject Wikipedia" pl.text="Wikipedia podmiotu" de.text="Subjekt Wikipedia" match="key" />
+                <text key="subject:wikidata" text="Subject Wikidata" pl.text="Wikidata podmiotu" de.text="Subjekt Wikidata" match="key" />
+                <text key="subject:wikimedia_commons" text="Subject Wikimedia" pl.text="Wikimedia podmiotu" de.text="Subjekt Wikimedia" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
@@ -14011,87 +14002,100 @@
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
-            <item name="Species' Wiki" pl.name="Wiki gatunku" icon="FIXME" preset_name_label="true">
+            <separator />
+            <item name="Species Wiki" pl.name="Wiki gatunku" de.name="Wissenschaftliche Artname Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:species" />
                 <label text="Specifies the species of the feature." pl.text="Określa gatunek obiektu." />
                 <space />
                 <text key="species" text="Species" match="key" />
-                <text key="species:wikipedia" text="Species' Wikipedia" pl.text="Wikipedia gatunku" match="key" />
-                <text key="species:wikidata" text="Species' Wikidata" pl.text="Wikidata gatunku" match="key" />
+                <text key="species:wikipedia" text="Species Wikipedia" pl.text="Wikipedia gatunku" de.text="Wissenschaftliche Artname Wikipedia" match="key" />
+                <text key="species:wikidata" text="Species Wikidata" pl.text="Wikidata gatunku" de.text="Wissenschaftliche Artname Wikidata" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
-            <item name="Buried person Wiki" pl.name="Wiki pochowanej osoby" icon="FIXME" preset_name_label="true">
+            <item name="Buried person Wiki" pl.name="Wiki pochowanej osoby" de.name="Wiki der verstorbenen Person" icon="FIXME" preset_name_label="true">
                 <space />
-                <text key="buried:wikipedia" text="Buried person Wikipedia" pl.text="Wikipedia pochowanej osoby" match="key" />
-                <text key="buried:wikidata" text="Buried person Wikidata" pl.text="Wikidata pochowanej osoby" match="key" />
-                <text key="buried:wikimedia_commons" text="Buried person Wikimedia" pl.text="Wikimedia pochowanej osoby" match="key" />
-                <space />
-                <reference ref="wikipedia_wikidata_wikimedia" />
-            </item>
-            <item name="Name etymology Wiki" pl.name="Wiki pochodzenia nazwy" icon="FIXME" preset_name_label="true">
-                <link wiki="Key:name:etymology" />
-                <label text="Specifies the name etymology of the feature (where the name comes from)." pl.text="Określa pochodzenie nazwy obiektu." />
-                <space />
-                <reference ref="name" />
-                <text key="name:etymology" text="Name etymology" pl.text="Pochodzenie nazwy" match="key" />
-                <text key="name:etymology:wikipedia" text="Name etymology Wikipedia" pl.text="Wikipedia pochodzenia nazwy" match="key" />
-                <text key="name:etymology:wikidata" text="Name etymology Wikidata" pl.text="Wikidata pochodzenia nazwy" match="key" />
+                <text key="buried:wikipedia" text="Buried person Wikipedia" pl.text="Wikipedia pochowanej osoby" de.text="Wikipedia zur verstorbenen Person" match="key" />
+                <text key="buried:wikidata" text="Buried person Wikidata" pl.text="Wikidata pochowanej osoby" de.text="Wikidata zur verstorbenen Person" match="key" />
+                <text key="buried:wikimedia_commons" text="Buried person Wikimedia" pl.text="Wikimedia pochowanej osoby" de.text="Wikimedia zur verstorbenen Person" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
             <separator />
-            <item name="Brand Wiki" pl.name="Wiki marki | firmy" icon="FIXME" preset_name_label="true">
-                <link wiki="Key:brand" />
-                <label text="Specifies the brand of the feature." pl.text="Określa markę|firmę obiektu." />
+            <item name="Architect Wiki" pl.name="Wiki architekta" de.name="Architekt Wiki" icon="FIXME" preset_name_label="true">
+                <link wiki="Key:architect" />
+                <label text="Specifies whoever architected the object." pl.text="Określa, kto zaprojektował ten obiekt." />
                 <space />
-                <text key="brand" text="Brand" match="key" />
-                <text key="brand:wikipedia" text="Brand Wikipedia" pl.text="Wikipedia firmy" match="key" />
-                <text key="brand:wikidata" text="Brand Wikidata" pl.text="Wikidata firmy" match="key" />
-                <text key="brand:wikimedia_commons" text="Brand Wikimedia" pl.text="Wikimedia firmy" match="key" />
+                <text key="architect" text="Architect" pl.text="Architekt" de.text="Architekt" match="key" />
+                <text key="architect:wikipedia" text="Architect Wikipedia" pl.text="Wikipedia architekta" de.text="Architekt Wikipedia" match="key" />
+                <text key="architect:wikidata" text="Architect Wikidata" pl.text="Wikidata architekta" de.text="Architekt Wikidata" match="key" />
+                <text key="architect:wikimedia_commons" text="Architect Wikimedia" pl.text="Wikimedia architekta" de.text="Architekt Wikimedia" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
-            <item name="Manufacturer Wiki" pl.name="Wiki producenta" icon="FIXME" preset_name_label="true">
+            <item name="Artist Wiki" pl.name="Wiki artysty" de.name="Künstler-Wiki" icon="FIXME" preset_name_label="true">
+                <link wiki="Key:artist_name" />
+                <label text="Specifies whoever created the piece of art." pl.text="Określa, kto stworzył dzieło sztuki." />
+                <space />
+                <text key="artist_name" text="Artist Name" match="key" />
+                <text key="artist:wikipedia" text="Artist Wikipedia" pl.text="Wikipedia artysty" de.text="Künstler Wikipedia" match="key" />
+                <text key="artist:wikidata" text="Artist Wikidata" pl.text="Wikidata artysty" de.text="Künstler Wikidata" match="key" />
+                <text key="artist:wikimedia_commons" text="Artist Wikimedia" pl.text="Wikimedia artysty" de.text="Künstler Wikimedia" match="key" />
+                <space />
+                <reference ref="wikipedia_wikidata_wikimedia" />
+            </item>
+            <separator />
+            <item name="Brand Wiki" pl.name="Wiki marki" de.name="Marke Wiki" icon="FIXME" preset_name_label="true">
+                <link wiki="Key:brand" />
+                <label text="Specifies the brand of the feature." pl.text="Określa markę obiektu." />
+                <space />
+                <text key="brand" text="Brand" match="key" />
+                <text key="brand:wikipedia" text="Brand Wikipedia" pl.text="Wikipedia marki" de.text="Marke Wikipedia" match="key" />
+                <text key="brand:wikidata" text="Brand Wikidata" pl.text="Wikidata marki" de.text="Marke Wikidata" match="key" />
+                <text key="brand:wikimedia_commons" text="Brand Wikimedia" pl.text="Wikimedia marki" de.text="Marke Wikimedia" match="key" />
+                <space />
+                <reference ref="wikipedia_wikidata_wikimedia" />
+            </item>
+            <item name="Manufacturer Wiki" pl.name="Wiki producenta" de.name="Hersteller Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:manufacturer" />
                 <label text="Specifies the manufacturer of the feature." pl.text="Określa producenta obiektu." />
                 <space />
                 <text key="manufacturer" text="Manufacturer" match="key" />
-                <text key="manufacturer:wikipedia" text="Manufacturer Wikipedia" pl.text="Wikipedia producenta" match="key" />
-                <text key="manufacturer:wikidata" text="Manufacturer Wikidata" pl.text="Wikidata producenta" match="key" />
-                <text key="manufacturer:wikimedia_commons" text="Manufacturer Wikimedia" pl.text="Wikimedia producenta" match="key" />
+                <text key="manufacturer:wikipedia" text="Manufacturer Wikipedia" pl.text="Wikipedia producenta" de.text="Hersteller Wikipedia" match="key" />
+                <text key="manufacturer:wikidata" text="Manufacturer Wikidata" pl.text="Wikidata producenta" de.text="Hersteller Wikidata" match="key" />
+                <text key="manufacturer:wikimedia_commons" text="Manufacturer Wikimedia" pl.text="Wikimedia producenta" de.text="Hersteller Wikimedia" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
-            <item name="Model Wiki" pl.name="Wiki modelu" icon="FIXME" preset_name_label="true">
+            <item name="Model Wiki" pl.name="Wiki modelu" de.name="Modell Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:model" />
                 <label text="Specifies the model of the feature." pl.text="Określa model obiektu." />
                 <space />
                 <text key="model" text="Model" match="key" />
-                <text key="model:wikipedia" text="Model Wikipedia" pl.text="Wikipedia modelu" match="key" />
-                <text key="model:wikidata" text="Model Wikidata" pl.text="Wikidata modelu" match="key" />
+                <text key="model:wikipedia" text="Model Wikipedia" pl.text="Wikipedia modelu" de.text="Modell Wikipedia" match="key" />
+                <text key="model:wikidata" text="Model Wikidata" pl.text="Wikidata modelu" de.text="Modell Wikidata" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
-            <item name="Network Wiki" pl.name="Wiki sieci" icon="FIXME" preset_name_label="true">
+            <item name="Network Wiki" pl.name="Wiki sieci" de.name="Netzwerk Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:network" />
                 <label text="Specifies the network of the feature." pl.text="Określa sieć, do której należy obiekt." />
                 <space />
                 <text key="network" text="Network" match="key" />
-                <text key="network:wikipedia" text="Network Wikipedia" pl.text="Wikipedia sieci" match="key" />
-                <text key="network:wikidata" text="Network Wikidata" pl.text="Wikidata sieci" match="key" />
-                <text key="network:wikimedia_commons" text="Network Wikimedia" pl.text="Wikimedia sieci" match="key" />
+                <text key="network:wikipedia" text="Network Wikipedia" pl.text="Wikipedia sieci" de.text="Netzwerk Wikipedia" match="key" />
+                <text key="network:wikidata" text="Network Wikidata" pl.text="Wikidata sieci" de.text="Netzwerk Wikidata" match="key" />
+                <text key="network:wikimedia_commons" text="Network Wikimedia" pl.text="Wikimedia sieci" de.text="Netzwerk Wikimedia" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
-            <item name="Operator Wiki" pl.name="Wiki operatora" icon="FIXME" preset_name_label="true">
+            <item name="Operator Wiki" pl.name="Wiki operatora" de.name="Betreiber Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:operator" />
                 <label text="Specifies the operator of the feature." pl.text="Określa operatora lub zarządcę obiektu." />
                 <space />
                 <text key="operator" text="Operator" match="key" />
-                <text key="operator:wikipedia" text="Operator Wikipedia" pl.text="Wikipedia operatora" match="key" />
-                <text key="operator:wikidata" text="Operator Wikidata" pl.text="Wikidata operatora" match="key" />
-                <text key="operator:wikimedia_commons" text="Operator Wikimedia" pl.text="Wikimedia operatora" match="key" />
+                <text key="operator:wikipedia" text="Operator Wikipedia" pl.text="Wikipedia operatora" de.text="Betreiber Wikipedia" match="key" />
+                <text key="operator:wikidata" text="Operator Wikidata" pl.text="Wikidata operatora" de.text="Betreiber Wikidata" match="key" />
+                <text key="operator:wikimedia_commons" text="Operator Wikimedia" pl.text="Wikimedia operatora" de.text="Betreiber Wikimedia" match="key" />
                 <space />
                 <reference ref="wikipedia_wikidata_wikimedia" />
             </item>
