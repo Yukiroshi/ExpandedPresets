@@ -644,9 +644,9 @@
         <text key="wikidata" text="Wikidata" match="key" />
     </chunk>
     <chunk id="wikipedia_wikidata_wikimedia">
-        <label text="For Wikipedia use „language:page title” or „language:page title#section_of_the_page”" pl.text="Dla Wikipedii użyj „język:tytuł strony” lub „język:tytuł strony#sekcja_strony”" />
-        <label text="For Wikidata use „Qxxxxxx”." pl.text="Dla Wikidanych użyj „Qxxxxxx”." />
-        <label text="For Wikimedia use „File:xxxxxx.xxx” or „Category:xxxxx”." pl.text="DLa Wikimedii użyj „File:xxxxxx.xxx” lub „Category:xxxxx”" />
+        <label text="For Wikipedia use „language:page title” or „language:page title#section_of_the_page”" pl.text="Dla Wikipedii użyj „język:tytuł strony” lub „język:tytuł strony#sekcja_strony”" de.text="Für Wikipedia verwende „de:Seitentitel“ oder „de:Seitentitel#Abschnitt_der_Seite“" />
+        <label text="For Wikidata use „Qxxxxxx”." pl.text="Dla Wikidanych użyj „Qxxxxxx”." de.text="Für Wikidata verwende „Qxxxxxx“." />
+        <label text="For Wikimedia use „File:xxxxxx.xxx” or „Category:xxxxx”." pl.text="DLa Wikimedii użyj „File:xxxxxx.xxx” lub „Category:xxxxx”" de.text="Für Wikimedia verwende bitte „File:xxxxxx.xxx“ oder „Category:xxxxx“." />
     </chunk>
     <chunk id="population_postcode_website">
         <text key="population" text="Population" />
@@ -13971,7 +13971,7 @@
             <separator />
             <item name="Subject Wiki" pl.name="Wiki podmiotu" de.name="Subjekt Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:subject" />
-                <label text="Specifies the subject that the feature is about (explains, commemorates, symbolizes, etc.)." pl.text="Określa podmiot lub temat, o którym jest obiekt (wyjaśnia, upamiętnia, symbolizuje itp.)." />
+                <label text="Specifies the subject that the feature is about (explains, commemorates, symbolizes, etc.)." pl.text="Określa podmiot lub temat, o którym jest obiekt (wyjaśnia, upamiętnia, symbolizuje itp.)." de.text="Gibt das Subjekt an, um das es bei dem Merkmal geht (das es erläutert, würdigt, symbolisiert usw.)." />
                 <space />
                 <text key="subject" text="Subject" pl.text="Podmiot" de.text="Subjekt" match="key" />
                 <text key="subject:wikipedia" text="Subject Wikipedia" pl.text="Wikipedia podmiotu" de.text="Subjekt Wikipedia" match="key" />
@@ -13982,7 +13982,7 @@
             </item>
             <item name="Memorial Subject Wiki" pl.name="Wiki podmiotu upamiętnienia" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:memorial:subject" />
-                <label text="Specifies the subject that the feature commemorates." pl.text="Określa podmiot, który obiekt upamiętnia." />
+                <label text="Specifies the subject that the feature commemorates." pl.text="Określa podmiot, który obiekt upamiętnia." de.text="Gibt das Thema an, dem das Merkmal gewidmet ist." />
                 <space />
                 <text key="memorial:subject" text="Memorial subject" pl.text="Podmiot upamiętnienia" match="key" />
                 <text key="memorial:subject:wikipedia" text="Memorial subject Wikipedia" pl.text="Wikipedia podmiotu upamiętnienia" match="key" />
