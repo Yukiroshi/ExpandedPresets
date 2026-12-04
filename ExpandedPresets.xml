@@ -5223,6 +5223,7 @@
                 <combo key="map_type" text="Detail Grade" values="topo,street,scheme,toposcope" />
                 <combo key="map_size" text="Shown Area" values="site,city,region" values_sort="false" />
                 <reference ref="name_operator_ref" />
+                <reference ref="support" />
                 <reference ref="desc" />
                 <optional text="Routes shown for:">
                     <check key="hiking" text="Hiking" />
@@ -5243,9 +5244,9 @@
                 <space />
                 <reference ref="braille" />
                 <reference ref="material" />
+                <reference ref="support" />
                 <reference ref="name_operator_ref" />
                 <reference ref="desc_blind" />
-                <link wiki="Tag:information=tactile_map" />
                 <preset_link preset_name="Tactile model" />
             </item>
             <item name="Information Board" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/info-board.svg" type="node" preset_name_label="true">
@@ -5279,6 +5280,7 @@
                 </combo>
                 <reference ref="desc" />
                 <space />
+                <reference ref="support" />
                 <reference ref="operator_ref" />
             </item>
             <item name="Tactile model" pl.name="Model dotykowy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/information.svg" type="node" preset_name_label="true">
@@ -5290,6 +5292,7 @@
                 <space />
                 <reference ref="braille" />
                 <reference ref="material" />
+                <reference ref="support" />
                 <reference ref="name_operator_ref" />
                 <space />
                 <reference ref="desc_blind" />
@@ -5303,6 +5306,7 @@
                 <label text="A Signpost/Guidepost to indicate the directions to different destinations." />
                 <space />
                 <reference ref="name_operator_ref" />
+                <reference ref="support" />
                 <text key="ele" text="Elevation (meters)" length="10" />
                 <optional text="Routes shown for:">
                     <check key="hiking" text="Hiking" />
@@ -5320,6 +5324,7 @@
                 <key key="information" value="route_marker" />
                 <space />
                 <reference ref="name_operator_ref" />
+                <reference ref="support" />
                 <text key="ele" text="Elevation (meters)" length="10" />
                 <optional text="Routes shown for:">
                     <check key="hiking" text="Hiking" />
@@ -5338,10 +5343,10 @@
                 <space />
                 <label text="Information access via electronic methods." />
                 <space />
-                <reference ref="name_operator" />
+                <reference ref="name_operator_ref" />
                 <reference ref="wheelchair" />
+                <reference ref="support" />
                 <reference ref="desc" />
-                <text key="ref" text="Reference number" />
                 <reference ref="fee" />
                 <reference ref="internet" />
             </item>
@@ -5352,10 +5357,10 @@
                 <space />
                 <label text="Information using headphones or a mobile phone." />
                 <space />
-                <reference ref="name_operator" />
+                <reference ref="name_operator_ref" />
                 <reference ref="wheelchair" />
+                <reference ref="support" />
                 <reference ref="desc" />
-                <text key="ref" text="Reference number" />
                 <reference ref="fee" />
                 <space />
                 <label text="Audioguide via mobile phone?" />
@@ -5367,6 +5372,7 @@
                 <key key="tourism" value="information" />
                 <space />
                 <reference ref="name_operator_ref" />
+                <reference ref="support" />
                 <reference ref="desc" />
             </item>
         </group>
