@@ -42,6 +42,9 @@
     <chunk id="gravel">
         <list_entry value="gravel" display_value="Gravel" pl.display_value="Żwir" de.display_value="Kies" />
     </chunk>
+    <chunk id="pebblestone">
+        <list_entry value="pebblestone" display_value="Pebblestone" pl.display_value="Kamyki (otoczaki)" de.display_value="Kieselstein" />
+    </chunk>
     <chunk id="surface">
         <combo key="surface" text="Surface" pl.text="Nawierzchnia" values_searchable="true" values_sort="false">
             <list_entry value="paved" display_value="Paved" pl.display_value="Utwardzona" de.display_value="Befestigt" />
@@ -64,7 +67,7 @@
             <list_entry value="compacted" display_value="Compacted" pl.display_value="Ubita" de.display_value="Verdichtete Deckschicht" />
             <list_entry value="fine_gravel" display_value="Fine gravel" pl.display_value="Drobny żwir" de.display_value="Loser Splitt" />
             <reference ref="gravel" />
-            <list_entry value="pebblestone" display_value="Pebblestone" pl.display_value="Kamyki (otoczaki)" de.display_value="Kieselstein" />
+            <reference ref="pebblestone" />
             <list_entry value="dirt" display_value="Dirt" pl.display_value="Ziemia" de.display_value="Unbefestigte Straße" />
             <reference ref="grass" />
             <list_entry value="grass_paver" display_value="Grass paver" pl.display_value="Kratka na trawę" de.display_value="Rasengittersteine" />
@@ -2513,9 +2516,9 @@
             </item>
             <item name="Named Junction" name_context="junction=yes" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/junction.svg" type="node,closedway" preset_name_label="true">
                 <link wiki="Tag:junction=yes" />
-                <label text="Used in some countries for a named road junction who’s name serves for local orientation." />
                 <key key="junction" value="yes" />
                 <space />
+                <label text="Used in some countries for a named road junction who’s name serves for local orientation." />
                 <space />
                 <reference ref="name_alt_old" />
             </item>
@@ -3104,9 +3107,9 @@
             <separator />
             <item name="Spring" icon="presets/landmark/spring.svg" type="node,closedway" preset_name_label="true">
                 <link wiki="Tag:natural=spring" />
-                <label text="A point where groundwater naturally flows to the surface of the earth from underground." />
                 <key key="natural" value="spring" />
                 <space />
+                <label text="A point where groundwater naturally flows to the surface of the earth from underground." />
                 <space />
                 <reference ref="name_alt_old" />
                 <check key="drinking_water" text="Drinking Water" />
@@ -3238,9 +3241,9 @@
             </item>
             <item name="Tailings Pond" icon="presets/misc/tailings_pond.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:man_made=tailings_pond" />
-                <label text="An area in which waterborn tailings are pumped to allow the separation of solids from the water" />
                 <key key="man_made" value="tailings_pond" />
                 <space />
+                <label text="An area in which waterborn tailings are pumped to allow the separation of solids from the water" />
                 <space />
                 <optional>
                     <combo key="resource" text="Material associated with the tailings" values="aggregate,bauxite,basalt,clay,coal,copper,dimension_stone,gold,ilmenite,iron_ore,lead,limestone,nickel,rutile,salt,silver,tin,zinc,zircon" />
@@ -3250,33 +3253,41 @@
             </item>
             <item name="Coastline" icon="presets/nautical/coast_line.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:natural=coastline" />
-                <label text="Line between the sea and land (with the water on the right side of the way)." />
                 <key key="natural" value="coastline" />
                 <space />
+                <label text="Line between the sea and land (with the water on the right side of the way)." />
                 <space />
                 <reference ref="name_alt_old" />
             </item>
             <separator />
             <item name="Shoal" pl.name="Mielizna" icon="presets/nautical/beach.svg" type="way,closedway,multipolygon">
                 <link wiki="Tag:natural=shoal" />
-                <label text="An area of the water floor which nears the water surface and is exposed at low tide or when a river/lake is not full of water." />
                 <key key="natural" value="shoal" />
                 <space />
+                <label text="An area of the water floor which nears the water surface and is exposed at low tide or when a river/lake is not full of water." />
                 <space />
-                <combo key="surface" text="Surface" values="gravel,pebblestone,sand" />
+                <combo key="surface" text="Surface" >
+                    <reference ref="gravel" />
+                    <reference ref="pebblestone" />
+                    <reference ref="sand" />
+                </combo>
             </item>
             <item name="Beach" icon="presets/nautical/beach.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=beach" />
-                <label text="A flat area of sand, gravel or pebble next to water." />
                 <key key="natural" value="beach" />
                 <space />
+                <label text="A flat area of sand, gravel or pebble next to water." />
                 <space />
                 <reference ref="name" />
                 <optional>
                     <reference ref="supervised" />
                     <reference ref="oh_wheelchair" />
                     <reference ref="POI_access" />
-                    <combo key="surface" text="Surface" values="gravel,pebblestone,sand" />
+                    <combo key="surface" text="Surface" >
+                        <reference ref="gravel" />
+                        <reference ref="pebblestone" />
+                        <reference ref="sand" />
+                    </combo>
                     <multiselect key="sport" text="Sport" values="swimming;surfing" rows="2" />
                     <combo key="nudism" text="Nudism" values="yes,no,obligatory,designated,customary,permissive" />
                 </optional>
@@ -3284,9 +3295,9 @@
             </item>
             <item name="Bay" icon="presets/nautical/bay.svg" type="node,way,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=bay" />
-                <label text="An area of water mostly surrounded by land but with level connection to the ocean or a lake." />
                 <key key="natural" value="bay" />
                 <space />
+                <label text="An area of water mostly surrounded by land but with level connection to the ocean or a lake." />
                 <space />
                 <reference ref="name_alt_old" />
                 <optional>
@@ -3295,9 +3306,9 @@
             </item>
             <item name="Cape" icon="presets/nautical/cape.svg" type="node,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=cape" />
-                <label text="A prominent, elevated piece of land sticking out into the sea or large lake." />
                 <key key="natural" value="cape" />
                 <space />
+                <label text="A prominent, elevated piece of land sticking out into the sea or large lake." />
                 <space />
                 <reference ref="name_alt_old" />
             </item>
@@ -5193,11 +5204,11 @@
             <separator />
             <item name="Information Office" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/briefcase-info.svg" type="node,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:information=office" />
-                <label text="An office where you can get information about a town or region." />
                 <key key="tourism" value="information" />
-                <space />
-                <space />
                 <key key="information" value="office" />
+                <space />
+                <label text="An office where you can get information about a town or region." />
+                <space />
                 <reference ref="name_oh_wheelchair" />
                 <reference ref="internet" />
                 <reference ref="link_contact_address_payment" />
@@ -5244,9 +5255,31 @@
                 <space />
                 <label text="A board with information." />
                 <space />
-                <reference ref="name_operator_ref" />
-                <combo key="board_type" text="Board Content" values="notice,history,nature,wildlife,plants,geology" />
+                <text key="board:title" text="Board title" pl.text="Tytuł tablicy" />
+                <combo key="board_type" text="Board Content" >
+                    <list_entry value="history" display_value="History" pl.display_value="O historii" />
+                    <list_entry value="nature" display_value="Nature" pl.display_value="Przyrodnicza" />
+                    <list_entry value="plants" display_value="Plants" pl.display_value="O florze" />
+                    <list_entry value="wildlife" display_value="Wildlife" pl.display_value="O faunie" />
+                    <list_entry value="notice" display_value="Notice" pl.display_value="Ogłoszeniowa" />
+                    <list_entry value="tourism" display_value="Tourism" pl.display_value="Turystyczna" />
+                    <list_entry value="art" display_value="Art" pl.display_value="O sztuce" />
+                    <list_entry value="geography" display_value="Geography" pl.display_value="Geograficzna" />
+                    <list_entry value="geology" display_value="Geology" pl.display_value="Geologiczna" />
+                    <list_entry value="technology" display_value="Technology" pl.display_value="O technologii" />
+                    <list_entry value="sight" display_value="Sight" pl.display_value="O miejscu (ogólna)" />
+                    <list_entry value="sport" display_value="Sport" pl.display_value="O aktywności fizycznej" />
+                    <list_entry value="astronomy" display_value="Astronomy" pl.display_value="O astronomii" />
+                    <list_entry value="planet_walk" display_value="Planet walk" pl.display_value="Spacer planetarny" />
+                    <list_entry value="hazard" display_value="Hazard" pl.display_value="O zagrożeniu" />
+                    <list_entry value="rules" display_value="Rules" pl.display_value="Regulamin" />
+                    <list_entry value="public_transport" display_value="Public transport" pl.display_value="Rozkład jazdy" />
+                    <list_entry value="communication" display_value="Communication" pl.display_value="Komunikacyjna" />
+                    <list_entry value="welcome_sign" display_value="Welcome sign" pl.display_value="Znak powitalny" />
+                </combo>
                 <reference ref="desc" />
+                <space />
+                <reference ref="operator_ref" />
             </item>
             <item name="Tactile model" pl.name="Model dotykowy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/information.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:information=tactile_model" />
@@ -5731,12 +5764,12 @@
                     <list_entry value="opera" />
                     <list_entry value="musical" />
                     <list_entry value="ballet" />
-                    <list_entry value="philharmonic" short_description="Orchestral performances" />
+                    <list_entry value="philharmonic" />
                     <list_entry value="chamber_music" short_description="Soloist or small ensemble music performances" />
                     <list_entry value="figure" />
                     <list_entry value="puppet" />
-                    <list_entry value="marionette" short_description="Figures hanging on strings" />
-                    <list_entry value="shadow_play" short_description="Figures are shadows" />
+                    <list_entry value="marionette" />
+                    <list_entry value="shadow_play" />
                     <list_entry value="cabaret" />
                     <list_entry value="boulevard" />
                     <list_entry value="circus" />
@@ -9014,10 +9047,8 @@
                 <link wiki="Tag:man_made=water_tower" />
                 <key key="man_made" value="water_tower" />
                 <space />
-                <optional>
-                    <reference ref="name_operator" />
-                    <reference ref="height" />
-                </optional>
+                <reference ref="name_operator" />
+                <reference ref="height" />
                 <preset_link preset_name="Water Tower Building" />
             </item>
             <separator />
@@ -9025,13 +9056,11 @@
                 <link wiki="Tag:man_made=antenna" />
                 <key key="man_made" value="antenna" />
                 <space />
-                <optional>
-                    <reference ref="name_operator_ref" />
-                    <reference ref="height" />
-                    <text key="ele" text="Elevation (meters)" length="10" />
-                    <reference ref="material" />
-                    <reference ref="communication" />
-                </optional>
+                <reference ref="name_operator_ref" />
+                <reference ref="height" />
+                <text key="ele" text="Elevation (meters)" length="10" />
+                <reference ref="material" />
+                <reference ref="communication" />
                 <preset_link preset_name="Mast" text="Similar but different tags:" />
                 <preset_link preset_name="Tower" text="Similar but different tags:" />
                 <preset_link preset_name="Big Communication Tower" text="Similar but different tags:" />
@@ -9048,14 +9077,12 @@
                     <list_entry value="radar" />
                     <list_entry value="siren" />
                 </combo>
-                <optional>
-                    <combo key="tower:construction" text="Type of construction" values="freestanding,guyed_lattice,guyed_tube,lattice" values_searchable="true" />
-                    <reference ref="name_operator_ref" />
-                    <reference ref="height" />
-                    <text key="ele" text="Elevation (meters)" length="10" />
-                    <reference ref="material" />
-                    <reference ref="communication" />
-                </optional>
+                <combo key="tower:construction" text="Type of construction" values="freestanding,guyed_lattice,guyed_tube,lattice" values_searchable="true" />
+                <reference ref="name_operator_ref" />
+                <reference ref="height" />
+                <text key="ele" text="Elevation (meters)" length="10" />
+                <reference ref="material" />
+                <reference ref="communication" />
                 <preset_link preset_name="Antenna" text="Similar but different tags:" />
                 <preset_link preset_name="Tower" text="Similar but different tags:" />
                 <preset_link preset_name="Big Communication Tower" text="Similar but different tags:" />
@@ -9076,19 +9103,17 @@
                     <list_entry value="radar" />
                     <list_entry value="watchtower" icon="presets/tower/observation.svg" icon_size="32" />
                 </combo>
-                <optional>
-                    <combo key="tower:construction" text="Type of construction" values="dish,dome,freestanding,lattice" values_searchable="true" />
-                    <reference ref="name_operator_ref" />
-                    <reference ref="height" />
-                    <text key="ele" text="Elevation (meters)" length="10" />
-                    <reference ref="material" />
-                    <reference ref="communication" />
-                    <space />
-                    <reference ref="POI_access" />
-                    <reference ref="oh" />
-                    <reference ref="fee_interval" />
-                    <space />
-                </optional>
+                <combo key="tower:construction" text="Type of construction" values="dish,dome,freestanding,lattice" values_searchable="true" />
+                <reference ref="name_operator_ref" />
+                <reference ref="height" />
+                <text key="ele" text="Elevation (meters)" length="10" />
+                <reference ref="material" />
+                <reference ref="communication" />
+                <space />
+                <reference ref="POI_access" />
+                <reference ref="oh" />
+                <reference ref="fee_interval" />
+                <space />
                 <preset_link preset_name="Antenna" text="Similar but different tags:" />
                 <preset_link preset_name="Mast" text="Similar but different tags:" />
                 <preset_link preset_name="Big Communication Tower" text="Similar but different tags:" />
@@ -9098,22 +9123,20 @@
             </item>
             <item name="Big Communication Tower" icon="presets/tower/communications_tower.svg" type="node,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:man_made=communications_tower" />
-                <label text="Big communication tower, usually higher than 100 meters." />
                 <key key="man_made" value="communications_tower" />
                 <space />
-                <optional>
-                    <combo key="tower:type" text="Type" values="communication,observation" default="communication" values_context="mast/tower" />
-                    <combo key="tower:construction" text="Type of construction" values="dish,dome,freestanding,lattice" values_searchable="true" />
-                    <reference ref="name_operator_ref" />
-                    <reference ref="height" />
-                    <text key="ele" text="Elevation (meters)" length="10" />
-                    <reference ref="material" />
-                    <reference ref="communication" />
-                    <space />
-                    <reference ref="POI_access" />
-                    <reference ref="oh" />
-                    <reference ref="fee_interval" />
-                </optional>
+                <label text="Big communication tower, usually higher than 100 meters." />
+                <combo key="tower:type" text="Type" values="communication,observation" default="communication" values_context="mast/tower" />
+                <combo key="tower:construction" text="Type of construction" values="dish,dome,freestanding,lattice" values_searchable="true" />
+                <reference ref="name_operator_ref" />
+                <reference ref="height" />
+                <text key="ele" text="Elevation (meters)" length="10" />
+                <reference ref="material" />
+                <reference ref="communication" />
+                <space />
+                <reference ref="POI_access" />
+                <reference ref="oh" />
+                <reference ref="fee_interval" />
                 <preset_link preset_name="Antenna" text="Similar but different tags:" />
                 <preset_link preset_name="Mast" text="Similar but different tags:" />
                 <preset_link preset_name="Tower" text="Similar but different tags:" />
@@ -9691,9 +9714,9 @@
             </item>
             <item name="Power Switchgear" icon="presets/power/switchgear.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:power=switchgear" />
-                <label text="(Please only use this tag if more detailed mapping using busbars and bays is impossible!)" />
                 <key key="power" value="switchgear" />
                 <space />
+                <label text="(Please only use this tag if more detailed mapping using busbars and bays is impossible!)" />
                 <space />
                 <reference ref="location" />
                 <reference ref="voltage" />
@@ -11226,6 +11249,7 @@
             <item name="Archaeological Site" icon="presets/sightseeing/archaeological.svg" type="node,closedway,multipolygon" preset_name_label="true" match_expression="archaeological_site -(archaeological_site=megalith | fortification | tumulus)">
                 <link wiki="Tag:historic=archaeological_site" />
                 <key key="historic" value="archaeological_site" />
+                <space />
                 <label text="A place in which evidence of past activity is preserved." pl.text="Miejsce, w którym zachowały się dowody na przeszłą działalność." de.text="Ein Ort, an dem Spuren vergangener Aktivitäten erhalten geblieben sind." />
                 <space />
                 <reference ref="name_alt_old" />
@@ -11332,6 +11356,7 @@
         <item name="Battlefield" pl.name="Pole bitwy" icon="presets/sightseeing/battlefield.svg" type="node,closedway,multipolygon" preset_name_label="true">
             <link wiki="Tag:historic=battlefield" />
             <key key="historic" value="battlefield" />
+            <space />
             <label text="The site of a battle or military skirmish in the past." pl.text="Miejsce bitwy z przeszłości. Może być na lądzie, lub morzu." />
             <space />
             <reference ref="name_alt_old" />
@@ -13136,10 +13161,10 @@
             </item>
             <item name="Farm" icon="presets/place/farm.svg" type="node,closedway,multipolygon,relation" preset_name_label="true">
                 <link wiki="Tag:place=farm" />
-                <label text="A farm within a bigger settlement" />
-                <label text="(please use isolated_dwelling for an isolated farm)" />
                 <key key="place" value="farm" />
                 <space />
+                <label text="A farm within a bigger settlement" />
+                <label text="(please use isolated_dwelling for an isolated farm)" />
                 <space />
                 <reference ref="name" />
                 <reference ref="population_postcode_website" />
@@ -13171,9 +13196,9 @@
         <group name="Geography" icon="presets/landmark/peak.svg">
             <item name="Peak" icon="presets/landmark/peak.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=peak" />
-                <label text="The top (summit) of a mountain or hill." />
                 <key key="natural" value="peak" />
                 <space />
+                <label text="The top (summit) of a mountain or hill." />
                 <space />
                 <reference ref="name" />
                 <text key="ele" text="Elevation (meters)" length="10" />
@@ -13181,9 +13206,9 @@
             </item>
             <item name="Saddle" icon="presets/landmark/saddle.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=saddle" />
-                <label text="A saddle point between mountains or hills." />
                 <key key="natural" value="saddle" />
                 <space />
+                <label text="A saddle point between mountains or hills." />
                 <space />
                 <reference ref="name" />
                 <text key="ele" text="Elevation (meters)" length="10" />
@@ -13191,9 +13216,9 @@
             </item>
             <item name="Glacier" icon="presets/landmark/glacier.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=glacier" />
-                <label text="A persistent body of dense ice that is constantly moving under its own weight." />
                 <key key="natural" value="glacier" />
                 <space />
+                <label text="A persistent body of dense ice that is constantly moving under its own weight." />
                 <space />
                 <reference ref="name" />
                 <text key="ele" text="Elevation (meters)" length="10" />
@@ -13201,9 +13226,9 @@
             </item>
             <item name="Volcano" icon="presets/landmark/volcano.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=volcano" />
-                <label text="A volcano, either dormant, extinct or active." />
                 <key key="natural" value="volcano" />
                 <space />
+                <label text="A volcano, either dormant, extinct or active." />
                 <space />
                 <reference ref="name" />
                 <text key="ele" text="Elevation (meters)" length="10" />
@@ -13223,9 +13248,9 @@
             </item>
             <item name="Ridge" icon="presets/landmark/ridge.svg" type="way" preset_name_label="true">
                 <link wiki="Tag:natural=ridge" />
-                <label text="A mountain or hill ridge." />
                 <key key="natural" value="ridge" />
                 <space />
+                <label text="A mountain or hill ridge." />
                 <space />
                 <reference ref="name" />
                 <preset_link preset_name="Arête" text="Similar but different tags:" />
@@ -13233,29 +13258,29 @@
             </item>
             <item name="Valley" icon="presets/landmark/valley.svg" type="way" preset_name_label="true">
                 <link wiki="Tag:natural=valley" />
-                <label text="A low area between hills." />
                 <key key="natural" value="valley" />
                 <space />
+                <label text="A low area between hills." />
                 <space />
                 <reference ref="name" />
                 <preset_link preset_name="Object Wiki" />
             </item>
             <item name="Cliff" icon="presets/misc/cliff.svg" type="node,way,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=cliff" />
-                <label text="A steep rock face exposure, with a significant vertical, or near vertical." />
-                <label text="Leave the lower face to the right of the way." />
                 <key key="natural" value="cliff" />
                 <space />
+                <label text="A steep rock face exposure, with a significant vertical, or near vertical." />
+                <label text="Leave the lower face to the right of the way." />
                 <space />
                 <reference ref="name_alt_old" />
                 <reference ref="height" />
             </item>
             <item name="Earth Bank" icon="presets/misc/earth_bank.svg" type="way" preset_name_label="true">
                 <link wiki="Tag:natural=earth_bank" />
-                <label text="A steep earth bank, with a significant vertical, or near vertical." />
-                <label text="Leave the lower face to the right of the way." />
                 <key key="natural" value="earth_bank" />
                 <space />
+                <label text="A steep earth bank, with a significant vertical, or near vertical." />
+                <label text="Leave the lower face to the right of the way." />
                 <space />
                 <text key="depth" text="Depth (meters)" />
                 <combo key="earth_bank" values="gully,scarp,cut_bank,grassy_steep_slope" text="Type" />
@@ -13284,9 +13309,9 @@
             </item>
             <item name="Cave Entrance" icon="presets/landmark/cave_entrance.svg" type="node,closedway" preset_name_label="true">
                 <link wiki="Tag:natural=cave_entrance" />
-                <label text="The entrance to a cave." />
                 <key key="natural" value="cave_entrance" />
                 <space />
+                <label text="The entrance to a cave." />
                 <space />
                 <reference ref="name" />
                 <reference ref="oh_wheelchair" />
@@ -13319,6 +13344,7 @@
             <item name="Shrub" icon="presets/landmark/shrub.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=shrub" />
                 <key key="natural" value="shrub" />
+                <space />
                 <label text="A single shrub." />
                 <space />
                 <reference ref="genus_species_taxon" />
@@ -13333,13 +13359,15 @@
             <item name="Tree Stump" pl.name="Pień drzewa" de.name="Baumstumpf" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-stump.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=tree_stump" />
                 <key key="natural" value="tree_stump" />
-                <label text="Tree stump left after a cut or fallen tree." pl.text="Pień drzewa pozostawiony po ściętym lub zwalonym drzewie." de.text="Baumstumpf, der nach dem Fällen oder Umstürzen eines Baumes zurückbleibt." />
+                <space />
+                <label text="Tree stump left after a cut or fallen tree." pl.text="Pień drzewa pozostawiony po ściętym lub przewalonym drzewie." de.text="Baumstumpf, der nach dem Fällen oder Umstürzen eines Baumes zurückbleibt." />
                 <space />
                 <reference ref="circumference" />
             </item>
             <item name="Tree" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=tree" />
                 <key key="natural" value="tree" />
+                <space />
                 <label text="A single tree." />
                 <space />
                 <reference ref="leaf_without_mixed" />
@@ -13366,6 +13394,7 @@
             <item name="Tree Row" icon="presets/landmark/tree_row.svg" type="way" preset_name_label="true">
                 <link wiki="Tag:natural=tree_row" />
                 <key key="natural" value="tree_row" />
+                <space />
                 <label text="A line of trees." />
                 <space />
                 <reference ref="leaf" />
@@ -13377,9 +13406,9 @@
             </item>
             <item name="Shrubbery" icon="presets/landmark/shrubbery.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=shrubbery" />
-                <label text="An area of shrubbery that is actively maintained or pruned by humans." />
                 <key key="natural" value="shrubbery" />
                 <space />
+                <label text="An area of shrubbery that is actively maintained or pruned by humans." />
                 <space />
                 <combo key="shrubbery:density" text="Effective density" values_searchable="true" values_sort="false">
                     <list_entry value="sparse" icon="presets/landmark/shrubbery/shrubbery_density_sparse.svg" short_description="Sparsely planted shrubbery. Generally speaking able-bodied persons could walk through them (although this is usually not desirable)." />
@@ -13407,9 +13436,9 @@
             </item>
             <item name="Wood" icon="presets/landmark/forest.svg" type="closedway,multipolygon" name_context="natural" preset_name_label="true">
                 <link wiki="Tag:natural=wood" />
-                <label text="Woodland where timber production does not dominate use." />
                 <key key="natural" value="wood" />
                 <space />
+                <label text="Woodland where timber production does not dominate use." />
                 <space />
                 <reference ref="name_alt_old" />
                 <reference ref="leaf" />
@@ -13948,6 +13977,7 @@
         <group name="Wikis" pl.name="Wiki" icon="FIXME" preset_name_label="true">
             <item name="Object Wiki" pl.name="Wiki obiektu" icon="FIXME" preset_name_label="true">
                 <link href="https://wiki.openstreetmap.org/wiki/Collaboration_with_Wikipedia#Linking_to_Wikipedia_articles_or_other_Wikimedia_projects_from_OSM_data" />
+                <space />
                 <label text="Provides a link to Wikimedia projects about the feature." pl.text="Określa link do projektów Wikimedia dotyczących tego obiektu." />
                 <space />
                 <text key="wikipedia" text="Wikipedia" match="key" />
@@ -13959,6 +13989,7 @@
             <separator />
             <item name="Name etymology Wiki" pl.name="Wiki pochodzenia nazwy" de.name="Wiki zur Herkunft des Namens" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:name:etymology" />
+                <space />
                 <label text="Specifies the name etymology of the feature (where the name comes from)." pl.text="Określa pochodzenie nazwy obiektu." />
                 <space />
                 <reference ref="name" />
@@ -13971,6 +14002,7 @@
             <separator />
             <item name="Subject Wiki" pl.name="Wiki podmiotu" de.name="Subjekt Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:subject" />
+                <space />
                 <label text="Specifies the subject that the feature is about (explains, commemorates, symbolizes, etc.)." pl.text="Określa podmiot lub temat, o którym jest obiekt (wyjaśnia, upamiętnia, symbolizuje itp.)." de.text="Gibt das Subjekt an, um das es bei dem Merkmal geht (das es erläutert, würdigt, symbolisiert usw.)." />
                 <space />
                 <text key="subject" text="Subject" pl.text="Podmiot" de.text="Subjekt" match="key" />
@@ -13982,6 +14014,7 @@
             </item>
             <item name="Memorial Subject Wiki" pl.name="Wiki podmiotu upamiętnienia" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:memorial:subject" />
+                <space />
                 <label text="Specifies the subject that the feature commemorates." pl.text="Określa podmiot, który obiekt upamiętnia." de.text="Gibt das Thema an, dem das Merkmal gewidmet ist." />
                 <space />
                 <text key="memorial:subject" text="Memorial subject" pl.text="Podmiot upamiętnienia" match="key" />
@@ -13993,6 +14026,7 @@
             </item>
             <item name="Artwork Subject Wiki" pl.name="Wiki podmiotu artystycznego" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:artwork:subject" />
+                <space />
                 <label text="Specifies the artwork subject that the feature displays." pl.text="Określa podmiot dzieła sztuki, które obiekt przedstawia." />
                 <space />
                 <text key="artwork:subject" text="Artwork subject" pl.text="Podmiot artystycznego" match="key" />
@@ -14005,6 +14039,7 @@
             <separator />
             <item name="Species Wiki" pl.name="Wiki gatunku" de.name="Wissenschaftliche Artname Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:species" />
+                <space />
                 <label text="Specifies the species of the feature." pl.text="Określa gatunek obiektu." />
                 <space />
                 <text key="species" text="Species" match="key" />
@@ -14024,6 +14059,7 @@
             <separator />
             <item name="Architect Wiki" pl.name="Wiki architekta" de.name="Architekt Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:architect" />
+                <space />
                 <label text="Specifies whoever architected the object." pl.text="Określa, kto zaprojektował ten obiekt." />
                 <space />
                 <text key="architect" text="Architect" pl.text="Architekt" de.text="Architekt" match="key" />
@@ -14035,6 +14071,7 @@
             </item>
             <item name="Artist Wiki" pl.name="Wiki artysty" de.name="Künstler-Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:artist_name" />
+                <space />
                 <label text="Specifies whoever created the piece of art." pl.text="Określa, kto stworzył dzieło sztuki." />
                 <space />
                 <text key="artist_name" text="Artist Name" match="key" />
@@ -14047,6 +14084,7 @@
             <separator />
             <item name="Brand Wiki" pl.name="Wiki marki" de.name="Marke Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:brand" />
+                <space />
                 <label text="Specifies the brand of the feature." pl.text="Określa markę obiektu." />
                 <space />
                 <text key="brand" text="Brand" match="key" />
@@ -14058,6 +14096,7 @@
             </item>
             <item name="Manufacturer Wiki" pl.name="Wiki producenta" de.name="Hersteller Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:manufacturer" />
+                <space />
                 <label text="Specifies the manufacturer of the feature." pl.text="Określa producenta obiektu." />
                 <space />
                 <text key="manufacturer" text="Manufacturer" match="key" />
@@ -14069,6 +14108,7 @@
             </item>
             <item name="Model Wiki" pl.name="Wiki modelu" de.name="Modell Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:model" />
+                <space />
                 <label text="Specifies the model of the feature." pl.text="Określa model obiektu." />
                 <space />
                 <text key="model" text="Model" match="key" />
@@ -14079,6 +14119,7 @@
             </item>
             <item name="Network Wiki" pl.name="Wiki sieci" de.name="Netzwerk Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:network" />
+                <space />
                 <label text="Specifies the network of the feature." pl.text="Określa sieć, do której należy obiekt." />
                 <space />
                 <text key="network" text="Network" match="key" />
@@ -14090,6 +14131,7 @@
             </item>
             <item name="Operator Wiki" pl.name="Wiki operatora" de.name="Betreiber Wiki" icon="FIXME" preset_name_label="true">
                 <link wiki="Key:operator" />
+                <space />
                 <label text="Specifies the operator of the feature." pl.text="Określa operatora lub zarządcę obiektu." />
                 <space />
                 <text key="operator" text="Operator" match="key" />
