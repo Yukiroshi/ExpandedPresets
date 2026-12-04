@@ -2469,6 +2469,10 @@
                 <link wiki="Tag:highway=turning_loop" />
                 <key key="highway" value="turning_loop" />
             </item>
+            <item name="Dead End" pl.name="Ślepy koniec" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/noexit.svg" type="node" preset_name_label="true">
+                <link wiki="Tag:noexit" />
+                <key key="noexit" value="yes" />
+            </item>
             <item name="City Limit Sign" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/sign-city.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:traffic_sign=city_limit" />
                 <key key="traffic_sign" value="city_limit" />
