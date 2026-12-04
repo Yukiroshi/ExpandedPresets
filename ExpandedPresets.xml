@@ -2168,12 +2168,12 @@
                 <key key="highway" value="footway" />
                 <optional>
                     <combo key="footway" text="Type" values_context="footway">
-                        <list_entry value="access_aisle" short_description="Marked footpath in a parking lot" />
-                        <list_entry value="crossing" short_description="A pedestrian crossing" />
                         <list_entry value="sidewalk" short_description="A footway alongside a street" />
-                        <list_entry value="link" short_description="Footway sections that do not exist but are necessary for routing" />
+                        <list_entry value="crossing" short_description="A pedestrian crossing" />
                         <list_entry value="traffic_island" short_description="Footway sections inside a crossing island" />
+                        <list_entry value="access_aisle" short_description="Marked footpath in a parking lot" />
                         <list_entry value="alley" short_description="Access for back entrances and/or emergency access" />
+                        <list_entry value="link" short_description="Footway sections that do not exist but are necessary for routing" />
                     </combo>
                     <reference ref="name_layer" />
                     <reference ref="surface_smoothness" />
