@@ -45,6 +45,35 @@
     <chunk id="pebblestone">
         <list_entry value="pebblestone" display_value="Pebblestone" pl.display_value="Kamyki (otoczaki)" de.display_value="Kieselstein" />
     </chunk>
+    <chunk id="sandstone">
+        <list_entry value="sandstone" display_value="Sandstone" pl.display_value="Piaskowiec" de.display_value="Sandstein" />
+    </chunk>
+    <chunk id="granite">
+        <list_entry value="granite" display_value="Granite" pl.display_value="Granit" de.display_value="Granit" />
+    </chunk>
+    <chunk id="material">
+        <combo key="material" text="Material" >
+            <reference ref="metal" />
+            <list_entry value="steel" display_value="Steel" pl.display_value="Stal" de.display_value="Stahl" />
+            <list_entry value="iron" display_value="Iron" pl.display_value="Żelazo" de.display_value="Eisen" />
+            <list_entry value="aluminium" display_value="Aluminium" pl.display_value="Aluminium" de.display_value="Aluminium" />
+            <reference ref="copper" />
+            <list_entry value="bronze" display_value="Bronze" pl.display_value="Brąz" de.display_value="Bronze" />
+            <list_entry value="brass" display_value="Brass" pl.display_value="Mosiądz" de.display_value="Messing" />
+            <list_entry value="gold" display_value="Gold" pl.display_value="Złoto" de.display_value="Gold" />
+            <reference ref="concrete" />
+            <reference ref="brick" />
+            <reference ref="stone" />
+            <reference ref="sandstone" />
+            <reference ref="granite" />
+            <list_entry value="marble" display_value="Marble" pl.display_value="Marmur" de.display_value="Marmor" />
+            <list_entry value="ceramic" display_value="Ceramic" pl.display_value="Ceramika" de.display_value="Keramik" />
+            <reference ref="plastic" />
+            <reference ref="rubber" />
+            <reference ref="glass" />
+            <reference ref="wood" />
+        </combo>
+    </chunk>
     <chunk id="surface">
         <combo key="surface" text="Surface" pl.text="Nawierzchnia" values_searchable="true" values_sort="false">
             <list_entry value="paved" display_value="Paved" pl.display_value="Utwardzona" de.display_value="Befestigt" />
@@ -174,29 +203,6 @@
         <list_entry value="propane" display_value="Propane" pl.display_value="Propan" />
         <list_entry value="oxygen" display_value="Oxygen" pl.display_value="Tlen" />
         <list_entry value="nitrogen" display_value="Nitrogen" pl.display_value="Azot" />
-    </chunk>
-    <chunk id="material">
-        <combo key="material" text="Material" values_context="material" values_searchable="true">
-            <reference ref="metal" />
-            <list_entry value="steel" display_value="Steel" pl.display_value="Stal" />
-            <list_entry value="iron" display_value="Iron" pl.display_value="Żelazo" />
-            <list_entry value="aluminium" display_value="Aluminium" pl.display_value="Aluminium" />
-            <reference ref="copper" />
-            <list_entry value="bronze" display_value="Bronze" pl.display_value="Brąz" />
-            <list_entry value="brass" display_value="Brass" pl.display_value="Mosiądz" />
-            <list_entry value="gold" display_value="Gold" pl.display_value="Złoto" />
-            <reference ref="concrete" />
-            <reference ref="brick" />
-            <reference ref="stone" />
-            <list_entry value="sandstone" display_value="Sandstone" pl.display_value="Piaskowiec" />
-            <list_entry value="granite" display_value="Granite" pl.display_value="Granit" />
-            <list_entry value="marble" display_value="Marble" pl.display_value="Marmur" />
-            <list_entry value="ceramic" display_value="Ceramic" pl.display_value="Ceramika" />
-            <reference ref="plastic" />
-            <reference ref="rubber" />
-            <reference ref="glass" />
-            <reference ref="wood" />
-        </combo>
     </chunk>
     <chunk id="color">
         <combo key="colour" text="Color (HTML name or hex code)" pl.text="Color (nazwa HTML albo kod hex)" values="white,silver,gray,black,brown,red,orange,yellow,green,blue,purple" values_context="color" values_sort="false" />
@@ -1108,7 +1114,13 @@
         <optional>
             <combo key="climbing:orientation" text="Orientation" values="N,NE,E,SE,S,SW,W,NW" values_no_i18n="true" values_sort="false" />
             <combo key="climbing:quality" text="Rock/ice quality" values="fragile,medium,solid" />
-            <combo key="climbing:rock" text="Rock type" values="limestone,sandstone,granite,basalt,slate" />
+            <combo key="climbing:rock" text="Rock type" >
+                <list_entry value="limestone" />
+                <reference ref="sandstone" />
+                <reference ref="granite" />
+                <list_entry value="basalt" />
+                <list_entry value="slate" />
+            </combo>
             <check key="climbing:summit_log" text="Summit/route log/register" />
             <check key="indoor" text="Climbing routes indoor" />
             <check key="outdoor" text="Climbing routes outdoor" />
@@ -1134,7 +1146,6 @@
         <combo key="crossing:markings" text="Markings" values_sort="false">
             <list_entry value="no" display_value="None" pl.display_value="Brak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-unmarked.svg" icon_size="32" />
             <list_entry value="yes" display_value="Yes" pl.display_value="Tak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" icon_size="32" />
-            <list_entry value="surface" display_value="Surface" pl.display_value="Nawierzchnia" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-surface.svg" icon_size="32" />
             <list_entry value="lines" display_value="Lines" pl.display_value="Linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines.svg" icon_size="32" />
             <list_entry value="lines:paired" display_value="Paired lines" pl.display_value="Podwójne linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines-paired.svg" icon_size="32" />
             <list_entry value="dashes" display_value="Dashes" pl.display_value="Przerywane linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dashes.svg" icon_size="32" />
@@ -1146,8 +1157,12 @@
             <list_entry value="ladder" display_value="Ladder" pl.display_value="Drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder.svg" icon_size="32" />
             <list_entry value="ladder:skewed" display_value="Skewed ladder" pl.display_value="Przekrzywiona drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-skewed.svg" icon_size="32" />
             <list_entry value="ladder:paired" display_value="Paired ladder" pl.display_value="Drabinka parami" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-paired.svg" icon_size="32" />
+            <list_entry value="surface" display_value="Surface" pl.display_value="Nawierzchnia" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-surface.svg" icon_size="32" />
             <list_entry value="pictograms" display_value="Pictograms" pl.display_value="Piktogramy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" icon_size="32" />
         </combo>
+    </chunk>
+    <chunk id="crossing_signals">
+        <check key="crossing:signals" text="With signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg" />
     </chunk>
     <chunk id="link_contact_address">
         <preset_link preset_name="Contact (Common Schema)" />
@@ -2267,18 +2282,13 @@
                     <combo key="traffic_signals:direction" text="Direction" values="forward,backward,both" />
                 </optional>
                 <optional text="Optional crossing attributes:">
-                    <combo key="crossing" text="Pedestrian crossing type">
-                        <list_entry value="uncontrolled" icon="presets/vehicle/crossing.svg" icon_size="32" />
-                        <list_entry value="traffic_signals" icon="presets/vehicle/crossing_traffic_signals.svg" icon_size="32" />
-                        <list_entry value="unmarked" icon="presets/vehicle/crossing_unmarked.svg" icon_size="32" />
-                        <list_entry value="no" />
-                    </combo>
-                    <combo key="crossing_ref" text="Crossing type name" values="zebra,pelican,toucan,puffin,pegasus,tiger" />
-                    <reference ref="kerb"/>
+                    <reference ref="crossing_markings" />
+                    <reference ref="kerb" />
                     <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
                     <check key="crossing:island" text="With island" />
                     <reference ref="check_crossing_access" />
-                    <label text="In case of crossing traffic signals:" />
+                    <space/>
+                    <reference ref="crossing_signals" />
                     <checkgroup columns="2">
                         <check key="button_operated" text="Button operated" />
                         <check key="traffic_signals:sound" text="Sound signals" />
@@ -2321,25 +2331,19 @@
                 <link wiki="Key:crossing" />
                 <key key="highway" value="crossing" />
                 <space />
-                <combo key="crossing" text="Pedestrian crossing type">
-                    <list_entry value="uncontrolled" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" icon_size="32" />
-                    <list_entry value="traffic_signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg" icon_size="32" />
-                    <list_entry value="unmarked" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-unmarked.svg" icon_size="32" />
-                    <list_entry value="informal" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-unmarked.svg" icon_size="32" />
-                </combo>
                 <reference ref="crossing_markings" />
-                <combo key="crossing_ref" text="Crossing type name" values="zebra,pelican,toucan,puffin,pegasus,tiger" values_searchable="true" />
                 <reference ref="kerb"/>
-                <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
                 <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
                 <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg"/>
-                <reference ref="check_crossing_access" />
-                <label text="In case of traffic signals:" />
-                <check key="crossing:signals" text="With signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg"/>
+                <reference ref="crossing_signals" />
                 <checkgroup columns="2">
                     <check key="button_operated" text="Button operated" />
                     <check key="traffic_signals:sound" text="Sound signals" />
                 </checkgroup>
+                <space />
+                <reference ref="check_crossing_access" />
+                <space />
+                <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
             </item>
             <group name="Traffic Calming" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-choker.svg">
                 <item name="Bump" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/speed-bump.svg" type="node,way" preset_name_label="true">
@@ -2576,7 +2580,7 @@
                 <link wiki="Tag:barrier=block" />
                 <key key="barrier" value="block" />
                 <reference ref="optional_maxwidth" />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <space />
                 <reference ref="highway_access_vehicle" />
                 <reference ref="check_access_nomotor" />
@@ -2603,7 +2607,7 @@
                 <link wiki="Tag:barrier=cycle_barrier" />
                 <key key="barrier" value="cycle_barrier" />
                 <reference ref="optional_maxwidth" />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <space />
                 <reference ref="highway_access_vehicle" />
                 <optional text="Non-motorized traffic:">
@@ -2698,14 +2702,12 @@
                 <reference ref="height" />
                 <preset_link preset_name="Species Wiki" />
             </item>
-            <item name="Fence" icon="presets/barrier/fence.svg" type="way,closedway" preset_name_label="true">
+            <item name="Fence" icon="presets/barrier/fence.svg" type="way,closedway" preset_name_label="true" match_expression="barrier=fence -fence_type=railing">
                 <link wiki="Tag:barrier=fence" />
                 <key key="barrier" value="fence" />
-                <optional>
-                    <combo key="fence_type" text="Type" values="barbed_wire,bars,chain_link,concrete,corrugated_metal,electric,glass,knee_rail,krest,net,paling,panel,pole,post_and_rail,railing,roundpole,slatted,split_rail,temporary,welded_diamond_mesh,wire" />
-                    <reference ref="height" />
-                    <reference ref="material_color" />
-                </optional>
+                <combo key="fence_type" text="Type" values="barbed_wire,bars,chain_link,concrete,corrugated_metal,electric,glass,knee_rail,krest,net,paling,panel,pole,post_and_rail,railing,roundpole,slatted,split_rail,temporary,welded_diamond_mesh,wire" />
+                <reference ref="height" />
+                <reference ref="material_color" />
             </item>
             <item name="Railing" pl.name="Barierka" icon="presets/barrier/cable_barrier.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:fence_type=railing" />
@@ -2735,7 +2737,7 @@
                 <key key="barrier" value="wall" />
                 <reference ref="optional_height" />
                 <combo key="wall" text="Type" values="brick,castle_wall,concrete,dry_stone,flood_wall,noise_barrier,seawall,stone" values_searchable="true" />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <reference ref="area" />
             </item>
             <item name="City Wall" icon="presets/barrier/city_wall.svg" type="way,closedway,multipolygon" preset_name_label="true">
@@ -2743,19 +2745,19 @@
                 <key key="barrier" value="city_wall" />
                 <reference ref="optional_height" />
                 <check key="two_sided" text="Two-sided" disable_off="true" />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <reference ref="area" />
             </item>
             <item name="Retaining Wall" icon="presets/barrier/retaining_wall.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:barrier=retaining_wall" />
                 <key key="barrier" value="retaining_wall" />
                 <reference ref="optional_height" />
-                <reference ref="material" />
+                <reference ref="material_color" />
             </item>
             <item name="Jersey Barrier" icon="presets/barrier/jersey_barrier.svg" type="node,way,closedway" preset_name_label="true">
                 <link wiki="Tag:barrier=jersey_barrier" />
                 <key key="barrier" value="jersey_barrier" />
-                <reference ref="material" />
+                <reference ref="material_color" />
             </item>
             <item name="Log" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/log.svg" type="node,way" preset_name_label="true">
                 <link wiki="Tag:barrier=log" />
@@ -2793,7 +2795,7 @@
                 <link wiki="Tag:barrier=entrance" />
                 <key key="barrier" value="entrance" />
                 <reference ref="optional_maxheight_maxwidth" />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <space />
                 <reference ref="highway_access_vehicle" />
                 <reference ref="check_access_nomotor" />
@@ -3151,7 +3153,7 @@
                 <reference ref="name_alt_old" />
                 <reference ref="ref" />
                 <space />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <reference ref="area" />
             </item>
             <separator />
@@ -3739,7 +3741,6 @@
                 <link wiki="Tag:railway=crossing" />
                 <key key="railway" value="crossing" />
                 <optional>
-                    <combo key="crossing" text="Crossing type" values="uncontrolled,traffic_signals" />
                     <reference ref="supervised" />
                     <reference ref="check_crossing_access" />
                     <check key="crossing:light" text="Traffic lights" />
@@ -5291,7 +5292,7 @@
                 <label text="Model of buildings and surroundings that can be explored with fingers." />
                 <space />
                 <reference ref="braille" />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <reference ref="support" />
                 <reference ref="name_operator_ref" />
                 <space />
@@ -5424,7 +5425,10 @@
                 <link wiki="Tag:attraction=animal" />
                 <key key="attraction" value="animal" />
                 <space />
-                <reference ref="name_alt_old" />
+                <reference ref="name_operator" />
+                <reference ref="oh" />
+                <reference ref="link_contact_address_payment" />
+                <preset_link preset_name="Species Wiki" />
             </item>
             <item name="Dog Park" icon="presets/leisure/dogpark.svg" type="node,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:leisure=dog_park" />
@@ -8601,7 +8605,7 @@
                 <space />
                 <reference ref="inscription" />
                 <space />
-                <reference ref="material" />
+                <reference ref="material_color" />
             </item>
             <item name="Carpet hanger" pl.name="Trzepak na dywan" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/cloth.svg" type="node,way" preset_name_label="true">
                 <link wiki="Tag:man_made=carpet_hanger" />
@@ -9202,7 +9206,7 @@
                 <key key="man_made" value="manhole" />
                 <space />
                 <combo key="manhole" text="Type" values="drain,gas,heat,cold,power,rainwater,sewer,telecom,water,unknown" values_context="manhole" values_searchable="true" />
-                <reference ref="material" />
+                <reference ref="material_color" />
                 <reference ref="operator_ref" />
             </item>
         </group>
@@ -9945,8 +9949,7 @@
                 <key key="utility" value="power" match="keyvalue!" />
                 <space />
                 <reference ref="operator_ref" />
-                <combo key="material" text="Material" values="concrete,metal,plastic,steel,stone,wood" />
-                <reference ref="color" />
+                <reference ref="material_color" />
                 <reference ref="location" />
                 <space />
                 <label text="Indicates:" />
@@ -9961,7 +9964,7 @@
                 <space />
                 <reference ref="operator_ref" />
                 <reference ref="manufacturer" />
-                <reference ref="color" />
+                <reference ref="material_color" />
             </item>
             <item name="Telephone Exchange" icon="presets/telecom/exchange.svg" type="node,closedway" preset_name_label="true">
                 <link wiki="Tag:telecom=exchange" />
@@ -13550,6 +13553,9 @@
                 <label text="A single notable free-standing rock, which may differ from the composition of the terrain it lies in." />
                 <space />
                 <check key="geological" text="Glacial erratic" pl.text="Głaz narzutowy" value_on="glacial_erratic" disable_off="true" />
+                <combo key="material" text="Material" >
+                    <reference ref="granite" />
+                </combo>
                 <reference ref="height" />
                 <reference ref="length" />
                 <reference ref="width" />
