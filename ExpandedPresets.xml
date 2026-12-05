@@ -514,7 +514,7 @@
         <combo key="opening_hours" text="Opening Hours" delimiter="|" values="24/7|08:30-12:30,15:30-20:00|Sa-Su 00:00-24:00|Mo-Su 09:00-21:00|Mo-Sa 08:00-18:00|Mo-Fr 09:00-17:00|Mo-Fr 08:30-20:00; Sa,Su 08:00-15:00; PH off|Mo-Fr 08:30-20:00; Tu-Su 08:00-15:00; Sa 08:00-12:00|Mo-Su 08:00-18:00; Apr 10-15 off; Jun 08:00-14:00; Aug off; Dec 25 off|sunrise-sunset|Su 10:00+|week 01-53/2 Fr 09:00-12:00; week 02-52/2 We 09:00-12:00" values_no_i18n="true" values_sort="false" />
     </chunk>
     <chunk id="wheelchair">
-        <combo key="wheelchair" text="Wheelchairs" values="yes,designated,limited,no" values_sort="false" />
+        <combo key="wheelchair" text="Wheelchairs" values="yes,designated,limited,no" values_sort="false" icon="presets/shop/medical_supply.svg" />
     </chunk>
     <chunk id="oh_wheelchair">
         <reference ref="oh" />
@@ -546,7 +546,7 @@
             <check key="toilets:unisex" text="Gender neutral" />
         </checkgroup>
         <combo key="toilets:access" values="customers,yes,no" text="Access" />
-        <combo key="toilets:wheelchair" values="yes,no,limited" values_context="toilets" text="Wheelchair accessible" />
+        <combo key="toilets:wheelchair" values="yes,no,limited" values_context="toilets" text="Wheelchair accessible" icon="presets/shop/medical_supply.svg" />
     </chunk>
     <chunk id="cuisine">
         <multiselect key="cuisine" text="Cuisine" values="african;american;arab;argentinian;asian;bagel;balkan;barbecue;bavarian;beef_bowl;brazilian;burger;cake;caribbean;chicken;chinese;coffee_shop;crepe;curry;danish;donut;ethiopian;filipino;fish;fish_and_chips;french;friture;frozen_yogurt;german;georgian;greek;heuriger;hot_dog;ice_cream;indian;indonesian;international;italian;japanese;kebab;korean;lebanese;malaysian;mediterranean;mexican;moroccan;noodle;pancake;pasta;persian;peruvian;pizza;polish;portuguese;ramen;regional;russian;sandwich;sausage;seafood;soba;spanish;steak_house;sushi;tex-mex;tapas;thai;turkish;vietnamese;wings" values_searchable="true" />
@@ -1143,29 +1143,46 @@
         </checkgroup>
     </chunk>
     <chunk id="crossing_markings">
-        <combo key="crossing:markings" text="Markings" values_sort="false">
-            <list_entry value="no" display_value="None" pl.display_value="Brak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-unmarked.svg" icon_size="32" />
-            <list_entry value="yes" display_value="Yes" pl.display_value="Tak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" icon_size="32" />
-            <list_entry value="lines" display_value="Lines" pl.display_value="Linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines.svg" icon_size="32" />
-            <list_entry value="lines:paired" display_value="Paired lines" pl.display_value="Podwójne linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines-paired.svg" icon_size="32" />
-            <list_entry value="dashes" display_value="Dashes" pl.display_value="Przerywane linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dashes.svg" icon_size="32" />
-            <list_entry value="dots" display_value="Dots" pl.display_value="Linie z „kropek”" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dots.svg" icon_size="32" />
-            <list_entry value="zebra" display_value="Zebra" pl.display_value="Zebra (pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra.svg" icon_size="32" />
-            <list_entry value="zebra:double" display_value="Double zebra" pl.display_value="Podwójna zebra (podwójne pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-double.svg" icon_size="32" />
-            <list_entry value="zebra:paired" display_value="Paired zebra" pl.display_value="Zebra parami (pasy parami)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-paired.svg" icon_size="32" />
-            <list_entry value="zebra:bicolour" display_value="Bicolour zebra" pl.display_value="Dwukolorowa zebra (dwukolorowe pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-bicolour.svg" icon_size="32" />
-            <list_entry value="ladder" display_value="Ladder" pl.display_value="Drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder.svg" icon_size="32" />
-            <list_entry value="ladder:skewed" display_value="Skewed ladder" pl.display_value="Przekrzywiona drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-skewed.svg" icon_size="32" />
-            <list_entry value="ladder:paired" display_value="Paired ladder" pl.display_value="Drabinka parami" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-paired.svg" icon_size="32" />
-            <list_entry value="surface" display_value="Surface" pl.display_value="Nawierzchnia" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-surface.svg" icon_size="32" />
-            <list_entry value="pictograms" display_value="Pictograms" pl.display_value="Piktogramy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" icon_size="32" />
-        </combo>
+        <list_entry value="no" display_value="None" pl.display_value="Brak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-unmarked.svg" icon_size="32" />
+        <list_entry value="yes" display_value="Yes" pl.display_value="Tak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" icon_size="32" />
+        <list_entry value="lines" display_value="Lines" pl.display_value="Linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines.svg" icon_size="32" />
+        <list_entry value="lines:paired" display_value="Paired lines" pl.display_value="Podwójne linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines-paired.svg" icon_size="32" />
+        <list_entry value="dashes" display_value="Dashes" pl.display_value="Przerywane linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dashes.svg" icon_size="32" />
+        <list_entry value="dots" display_value="Dots" pl.display_value="Linie z „kropek”" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dots.svg" icon_size="32" />
+        <list_entry value="dots:bicolour" display_value="Bicolour dots" pl.display_value="Dwukolorowe linie z „kropek”" icon="FIXME" icon_size="32" />
+        <list_entry value="zebra" display_value="Zebra" pl.display_value="Zebra (pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra.svg" icon_size="32" />
+        <list_entry value="zebra:double" display_value="Double zebra" pl.display_value="Podwójna zebra (podwójne pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-double.svg" icon_size="32" />
+        <list_entry value="zebra:paired" display_value="Paired zebra" pl.display_value="Zebra parami (pasy parami)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-paired.svg" icon_size="32" />
+        <list_entry value="zebra:bicolour" display_value="Bicolour zebra" pl.display_value="Dwukolorowa zebra (dwukolorowe pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-bicolour.svg" icon_size="32" />
+        <list_entry value="ladder" display_value="Ladder" pl.display_value="Drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder.svg" icon_size="32" />
+        <list_entry value="ladder:skewed" display_value="Skewed ladder" pl.display_value="Przekrzywiona drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-skewed.svg" icon_size="32" />
+        <list_entry value="ladder:paired" display_value="Paired ladder" pl.display_value="Drabinka parami" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-paired.svg" icon_size="32" />
+        <list_entry value="surface" display_value="Surface" pl.display_value="Nawierzchnia" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-surface.svg" icon_size="32" />
+        <list_entry value="pictograms" display_value="Pictograms" pl.display_value="Piktogramy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" icon_size="32" />
     </chunk>
     <chunk id="crossing_signals">
         <check key="crossing:signals" text="With signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg" />
     </chunk>
     <chunk id="crossing_signed">
-        <check key="crossing:signed" text="Vertical sign" pl.text="Znak pionowy" icon="FIXME" />
+        <check key="crossing:signed" text="Vertical sign" pl.text="Znak pionowy" icon="presets/transport/way/dedicated_footway.svg" />
+    </chunk>
+    <chunk id="crossing_common">
+        <checkgroup columns="3">
+            <reference ref="crossing_signals" />
+            <check key="button_operated" text="Button operated" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/turning-loop.svg" />
+            <check key="traffic_signals:sound" text="Sound signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/music.svg" />
+        </checkgroup>
+        <space />
+        <checkgroup columns="3">
+        <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg" />
+        <check key="flashing_lights" text="Flashing lights" pl.text="Migające światełka" icon="https://raw.githubusercontent.com/Yukiroshi/Clean-JOSM/refs/heads/main/electric.svg" />
+        <check key="traffic_calming" text="Table" pl.text="Wyniesione przejście" value_on="table" disable_off="true" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/speed-table.svg" />
+        </checkgroup>
+        <space />
+        <reference ref="kerb"/>
+        <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
+        <space />
+        <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
     </chunk>
     <chunk id="link_contact_address">
         <preset_link preset_name="Contact (Common Schema)" />
@@ -2211,7 +2228,7 @@
                         <check key="ramp:stroller" text="Stroller ramp" />
                         <check key="ramp:bicycle" text="Bicycle ramp" />
                     </checkgroup>
-                    <combo key="ramp:wheelchair" text="Wheelchair ramp" values="yes,limited,no" />
+                    <combo key="ramp:wheelchair" text="Wheelchair ramp" values="yes,limited,no" icon="presets/shop/medical_supply.svg" />
                     <combo key="ramp:luggage" text="Luggage ramp" values="yes,automatic,manual,no" />
                     <space />
                     <check key="handrail" text="Handrail" />
@@ -2251,31 +2268,36 @@
             </item>
         </group>
         <group name="Waypoints" icon="presets/vehicle/waypoints.svg">
-            <item name="Motorway Junction" icon="presets/vehicle/motorway_junction.svg" type="node" preset_name_label="true">
-                <link wiki="Tag:highway=motorway_junction" />
-                <key key="highway" value="motorway_junction" />
+            <item name="Pedestrian Crossing" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" type="node" preset_name_label="true" match_expression="highway=crossing -(bicycle=yes | designated)">
+                <link wiki="Tag:highway=crossing" />
+                <key key="highway" value="crossing" />
                 <space />
-                <reference ref="name" />
-                <check key="noname" text="Junction has no name" disable_off="true" />
-                <text key="ref" text="Number" />
-                <check key="noref" text="Junction has no reference" disable_off="true" />
+                <reference ref="crossing_signed" />
+                <space />
+                <combo key="crossing:markings" text="Markings" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <space />
+                <reference ref="crossing_common" />
+                <space />
+                <reference ref="check_crossing_access" />
             </item>
-            <item name="Services" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/services.svg" type="node,closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:highway=services" />
-                <key key="highway" value="services" />
-                <optional>
-                    <reference ref="name_operator" />
-                    <reference ref="toilets" />
-                </optional>
-            </item>
-            <item name="Rest Area" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/rest-area.svg" type="node,closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:highway=rest_area" />
-                <key key="highway" value="rest_area" />
-                <optional>
-                    <reference ref="name" />
-                    <reference ref="toilets" />
-                    <check key="drinking_water" text="Drinking Water" />
-                </optional>
+            <item name="Pedestrian and Bicycle Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" type="node" preset_name_label="true">
+                <link wiki="Tag:highway=crossing" />
+                <key key="highway" value="crossing" />
+                <key key="bicycle" value="yes" />
+                <space />
+                <reference ref="crossing_signed" />
+                <space />
+                <check key="crossing:markings" text="Markings" default="on" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" />
+                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <space />
+                <reference ref="crossing_common" />
             </item>
             <separator />
             <item name="Traffic Signal" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg" type="node" preset_name_label="true">
@@ -2286,19 +2308,14 @@
                 </optional>
                 <optional text="Optional crossing attributes:">
                     <reference ref="crossing_signed" />
-                    <reference ref="crossing_markings" />
-                    <reference ref="crossing_signals" />
-                    <checkgroup columns="2">
-                        <check key="button_operated" text="Button operated" />
-                        <check key="traffic_signals:sound" text="Sound signals" />
-                    </checkgroup>
-                    <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg"/>
-                    <reference ref="kerb"/>
-                    <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
+                    <space />
+                    <combo key="crossing:markings" text="Markings" values_sort="false">
+                        <reference ref="crossing_markings" />
+                    </combo>
+                    <space />
+                    <reference ref="crossing_common" />
                     <space />
                     <reference ref="check_crossing_access" />
-                    <space />
-                    <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
                 </optional>
                 <optional text="Optional values for specific countries">
                     <reference ref="name_alt" />
@@ -2333,23 +2350,32 @@
                 <preset_link preset_name="Roundabout" text="Similar but different tags:" />
                 <preset_link preset_name="Circular junction" text="Similar but different tags:" />
             </item>
-            <item name="Pedestrian Crossing" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" type="node" preset_name_label="true">
-                <link wiki="Key:crossing" />
-                <key key="highway" value="crossing" />
+            <separator/>
+            <item name="Motorway Junction" icon="presets/vehicle/motorway_junction.svg" type="node" preset_name_label="true">
+                <link wiki="Tag:highway=motorway_junction" />
+                <key key="highway" value="motorway_junction" />
                 <space />
-                <reference ref="crossing_signed" />
-                <reference ref="crossing_markings" /><reference ref="crossing_signals" />
-                <checkgroup columns="2">
-                    <check key="button_operated" text="Button operated" />
-                    <check key="traffic_signals:sound" text="Sound signals" />
-                </checkgroup>
-                <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg"/>
-                <reference ref="kerb"/>
-                <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
-                <space />
-                <reference ref="check_crossing_access" />
-                <space />
-                <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
+                <reference ref="name" />
+                <check key="noname" text="Junction has no name" disable_off="true" />
+                <text key="ref" text="Number" />
+                <check key="noref" text="Junction has no reference" disable_off="true" />
+            </item>
+            <item name="Services" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/services.svg" type="node,closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:highway=services" />
+                <key key="highway" value="services" />
+                <optional>
+                    <reference ref="name_operator" />
+                    <reference ref="toilets" />
+                </optional>
+            </item>
+            <item name="Rest Area" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/rest-area.svg" type="node,closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:highway=rest_area" />
+                <key key="highway" value="rest_area" />
+                <optional>
+                    <reference ref="name" />
+                    <reference ref="toilets" />
+                    <check key="drinking_water" text="Drinking Water" />
+                </optional>
             </item>
             <group name="Traffic Calming" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-choker.svg">
                 <item name="Bump" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/speed-bump.svg" type="node,way" preset_name_label="true">
@@ -3758,7 +3784,9 @@
                     <check key="crossing:bell" text="Sound signals" />
                     <combo key="crossing:barrier" text="Barrier" values="yes,no,half,full,double_half" values_context="crossing:barrier" />
                     <check key="crossing:saltire" text="Crossbuck" pl.text="Krzyż św. Andrzeja" default="on" />
-                    <reference ref="crossing_markings" />
+                    <combo key="crossing:markings" text="Markings" values_sort="false">
+                        <reference ref="crossing_markings" />
+                    </combo>
                 </optional>
             </item>
             <item name="Turntable" icon="presets/transport/railway/turntable.svg" type="node,closedway" preset_name_label="true">
@@ -13836,7 +13864,7 @@
         </group>
         <group name="Natural Monuments" pl.name="Pomniki przyrody" >
             <group name="Poland" pl.name="Polska" icon="https://raw.githubusercontent.com/Yukiroshi/Flags/refs/heads/main/PL.svg">
-                <item name="Central Register Of Forms Of Nature Protection" pl.name="Centralny Rejestr Form Ochrony Przyrody" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" preset_name_label="true" match_expression="tags:2- -&quot;crfop:inscription_end_date&quot;" >
+                <item name="Central Register Of Forms Of Nature Protection" pl.name="Centralny Rejestr Form Ochrony Przyrody" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" preset_name_label="true" match_expression="(tags:2-) -&quot;crfop:inscription_end_date&quot;" >
                     <link wiki="Tag:denotation=natural_monument" />
                     <key key="denotation" value="natural_monument" />
                     <key key="protected" value="yes" />
