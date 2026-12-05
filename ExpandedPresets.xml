@@ -1164,6 +1164,9 @@
     <chunk id="crossing_signals">
         <check key="crossing:signals" text="With signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg" />
     </chunk>
+    <chunk id="crossing_signed">
+        <check key="crossing:signed" text="Vertical sign" pl.text="Znak pionowy" icon="FIXME" />
+    </chunk>
     <chunk id="link_contact_address">
         <preset_link preset_name="Contact (Common Schema)" />
         <preset_link preset_name="Address" />
@@ -2282,17 +2285,20 @@
                     <combo key="traffic_signals:direction" text="Direction" values="forward,backward,both" />
                 </optional>
                 <optional text="Optional crossing attributes:">
+                    <reference ref="crossing_signed" />
                     <reference ref="crossing_markings" />
-                    <reference ref="kerb" />
-                    <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
-                    <check key="crossing:island" text="With island" />
-                    <reference ref="check_crossing_access" />
-                    <space/>
                     <reference ref="crossing_signals" />
                     <checkgroup columns="2">
                         <check key="button_operated" text="Button operated" />
                         <check key="traffic_signals:sound" text="Sound signals" />
                     </checkgroup>
+                    <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg"/>
+                    <reference ref="kerb"/>
+                    <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
+                    <space />
+                    <reference ref="check_crossing_access" />
+                    <space />
+                    <combo key="supervised" text="Crossing attendant" delimiter="|" values="yes|no|06:00-20:00|Mo-Fr 09:00-18:00,Sa 08:00-14:00|May-Sep 09:30-12:30,14:15-19:30" values_i18n="false" values_sort="false" />
                 </optional>
                 <optional text="Optional values for specific countries">
                     <reference ref="name_alt" />
@@ -2331,15 +2337,15 @@
                 <link wiki="Key:crossing" />
                 <key key="highway" value="crossing" />
                 <space />
-                <reference ref="crossing_markings" />
-                <reference ref="kerb"/>
-                <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
-                <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg"/>
-                <reference ref="crossing_signals" />
+                <reference ref="crossing_signed" />
+                <reference ref="crossing_markings" /><reference ref="crossing_signals" />
                 <checkgroup columns="2">
                     <check key="button_operated" text="Button operated" />
                     <check key="traffic_signals:sound" text="Sound signals" />
                 </checkgroup>
+                <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg"/>
+                <reference ref="kerb"/>
+                <combo key="tactile_paving" text="Tactile Paving" values="yes,no,incorrect" />
                 <space />
                 <reference ref="check_crossing_access" />
                 <space />
@@ -3739,6 +3745,7 @@
                     <check key="crossing:light" text="Traffic lights" />
                     <check key="crossing:bell" text="Sound signals" />
                     <combo key="crossing:barrier" text="Barrier" values="yes,no,half,full,double_half" values_context="crossing:barrier" />
+                    <check key="crossing:saltire" text="Crossbuck" pl.text="Krzyż św. Andrzeja" default="on" />
                 </optional>
             </item>
             <item name="Crossing" icon="presets/transport/railway/crossing.svg" type="node" preset_name_label="true">
@@ -3750,6 +3757,7 @@
                     <check key="crossing:light" text="Traffic lights" />
                     <check key="crossing:bell" text="Sound signals" />
                     <combo key="crossing:barrier" text="Barrier" values="yes,no,half,full,double_half" values_context="crossing:barrier" />
+                    <check key="crossing:saltire" text="Crossbuck" pl.text="Krzyż św. Andrzeja" default="on" />
                     <reference ref="crossing_markings" />
                 </optional>
             </item>
