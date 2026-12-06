@@ -1149,7 +1149,6 @@
         <list_entry value="lines:paired" display_value="Paired lines" pl.display_value="Podwójne linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines-paired.svg" icon_size="32" />
         <list_entry value="dashes" display_value="Dashes" pl.display_value="Przerywane linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dashes.svg" icon_size="32" />
         <list_entry value="dots" display_value="Dots" pl.display_value="Linie z „kropek”" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dots.svg" icon_size="32" />
-        <list_entry value="dots:bicolour" display_value="Bicolour dots" pl.display_value="Dwukolorowe linie z „kropek”" icon="FIXME" icon_size="32" />
         <list_entry value="zebra" display_value="Zebra" pl.display_value="Zebra (pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra.svg" icon_size="32" />
         <list_entry value="zebra:double" display_value="Double zebra" pl.display_value="Podwójna zebra (podwójne pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-double.svg" icon_size="32" />
         <list_entry value="zebra:paired" display_value="Paired zebra" pl.display_value="Zebra parami (pasy parami)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-paired.svg" icon_size="32" />
