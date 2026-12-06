@@ -2274,7 +2274,7 @@
                 <space />
                 <reference ref="crossing_signed" />
                 <space />
-                <combo key="crossing:markings" text="Markings" values_sort="false">
+                <combo key="crossing:markings" text="Markings" values_searchable="true" values_sort="false">
                     <reference ref="crossing_markings" />
                 </combo>
                 <space />
@@ -2290,10 +2290,10 @@
                 <reference ref="crossing_signed" />
                 <space />
                 <check key="crossing:markings" text="Markings" default="on" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" />
-                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" values_sort="false">
+                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" values_searchable="true" values_sort="false">
                     <reference ref="crossing_markings" />
                 </combo>
-                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" values_sort="false">
+                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" values_searchable="true" values_sort="false">
                     <reference ref="crossing_markings" />
                 </combo>
                 <space />
