@@ -6719,7 +6719,7 @@
             <item name="Waste Basket/Trash Can" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/trash-bin.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:amenity=waste_basket" />
                 <key key="amenity" value="waste_basket" />
-                <combo key="waste" text="Waste" values="trash,dog_excrement" />
+                <combo key="waste" text="Waste" values="trash,dog_excrement" default="trash" />
                 <reference ref="material_color" />
             </item>
             <item name="Waste Disposal/Dumpster" icon="presets/service/recycling/waste_disposal.svg" type="node" preset_name_label="true">
