@@ -5298,25 +5298,25 @@
                 <space />
                 <text key="board:title" text="Board title" pl.text="Tytuł tablicy" />
                 <combo key="board_type" text="Board Content" >
-                    <list_entry value="history" display_value="History" pl.display_value="O historii" />
-                    <list_entry value="nature" display_value="Nature" pl.display_value="Przyrodnicza" />
-                    <list_entry value="plants" display_value="Plants" pl.display_value="O florze" />
-                    <list_entry value="wildlife" display_value="Wildlife" pl.display_value="O faunie" />
-                    <list_entry value="notice" display_value="Notice" pl.display_value="Ogłoszeniowa" />
-                    <list_entry value="tourism" display_value="Tourism" pl.display_value="Turystyczna" />
-                    <list_entry value="art" display_value="Art" pl.display_value="O sztuce" />
-                    <list_entry value="geography" display_value="Geography" pl.display_value="Geograficzna" />
-                    <list_entry value="geology" display_value="Geology" pl.display_value="Geologiczna" />
-                    <list_entry value="technology" display_value="Technology" pl.display_value="O technologii" />
+                    <list_entry value="history" display_value="History" pl.display_value="Historia" />
+                    <list_entry value="nature" display_value="Nature" pl.display_value="Przyroda" />
+                    <list_entry value="plants" display_value="Plants" pl.display_value="Roślinność" />
+                    <list_entry value="wildlife" display_value="Wildlife" pl.display_value="Zwierzęta" />
+                    <list_entry value="notice" display_value="Notice" pl.display_value="Ogłoszenia" />
+                    <list_entry value="tourism" display_value="Tourism" pl.display_value="Turystyka" />
+                    <list_entry value="art" display_value="Art" pl.display_value="Sztuka" />
+                    <list_entry value="geography" display_value="Geography" pl.display_value="Geografia" />
+                    <list_entry value="geology" display_value="Geology" pl.display_value="Geologia" />
+                    <list_entry value="technology" display_value="Technology" pl.display_value="Technologia" />
                     <list_entry value="sight" display_value="Sight" pl.display_value="O miejscu (ogólna)" />
-                    <list_entry value="sport" display_value="Sport" pl.display_value="O aktywności fizycznej" />
-                    <list_entry value="astronomy" display_value="Astronomy" pl.display_value="O astronomii" />
+                    <list_entry value="sport" display_value="Sport" pl.display_value="Aktywności fizyczne" />
+                    <list_entry value="astronomy" display_value="Astronomy" pl.display_value="Astronomia" />
                     <list_entry value="planet_walk" display_value="Planet walk" pl.display_value="Spacer planetarny" />
-                    <list_entry value="hazard" display_value="Hazard" pl.display_value="O zagrożeniu" />
+                    <list_entry value="hazard" display_value="Hazard" pl.display_value="Zagrożenie" />
                     <list_entry value="rules" display_value="Rules" pl.display_value="Regulamin" />
                     <list_entry value="public_transport" display_value="Public transport" pl.display_value="Rozkład jazdy" />
                     <list_entry value="communication" display_value="Communication" pl.display_value="Komunikacyjna" />
-                    <list_entry value="welcome_sign" display_value="Welcome sign" pl.display_value="Znak powitalny" />
+                    <list_entry value="welcome_sign" display_value="Welcome sign" pl.display_value="Witacz" />
                 </combo>
                 <reference ref="desc" />
                 <space />
