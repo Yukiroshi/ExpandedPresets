@@ -5296,39 +5296,40 @@
                 <space />
                 <label text="A board with information." />
                 <space />
-                <text key="board:title" text="Board title" pl.text="Tytuł tablicy" />
+                <reference ref="name" />
+                <text key="board:title" text="Board title" pl.text="Tytuł tablicy" de.text="Titel einer Informationstafel" />
                 <combo key="board_type" text="Board Content" >
-                    <list_entry value="history" display_value="History" pl.display_value="Historia" />
-                    <list_entry value="nature" display_value="Nature" pl.display_value="Przyroda" />
-                    <list_entry value="plants" display_value="Plants" pl.display_value="Roślinność" />
-                    <list_entry value="wildlife" display_value="Wildlife" pl.display_value="Zwierzęta" />
-                    <list_entry value="notice" display_value="Notice" pl.display_value="Ogłoszenia" />
-                    <list_entry value="tourism" display_value="Tourism" pl.display_value="Turystyka" />
-                    <list_entry value="art" display_value="Art" pl.display_value="Sztuka" />
-                    <list_entry value="geography" display_value="Geography" pl.display_value="Geografia" />
-                    <list_entry value="geology" display_value="Geology" pl.display_value="Geologia" />
-                    <list_entry value="technology" display_value="Technology" pl.display_value="Technologia" />
-                    <list_entry value="sight" display_value="Sight" pl.display_value="O miejscu (ogólna)" />
-                    <list_entry value="sport" display_value="Sport" pl.display_value="Aktywności fizyczne" />
-                    <list_entry value="astronomy" display_value="Astronomy" pl.display_value="Astronomia" />
-                    <list_entry value="planet_walk" display_value="Planet walk" pl.display_value="Spacer planetarny" />
-                    <list_entry value="hazard" display_value="Hazard" pl.display_value="Zagrożenie" />
-                    <list_entry value="rules" display_value="Rules" pl.display_value="Regulamin" />
-                    <list_entry value="public_transport" display_value="Public transport" pl.display_value="Rozkład jazdy" />
-                    <list_entry value="communication" display_value="Communication" pl.display_value="Komunikacyjna" />
-                    <list_entry value="welcome_sign" display_value="Welcome sign" pl.display_value="Witacz" />
+                    <list_entry value="history" display_value="History" pl.display_value="Historia" de.display_value="Geschichte" />
+                    <list_entry value="nature" display_value="Nature" pl.display_value="Przyroda" de.display_value="Natur" />
+                    <list_entry value="plants" display_value="Plants" pl.display_value="Roślinność" de.display_value="Pflanzen" />
+                    <list_entry value="wildlife" display_value="Wildlife" pl.display_value="Zwierzęta" de.display_value="Tierwelt" />
+                    <list_entry value="notice" display_value="Notice" pl.display_value="Ogłoszenia" de.display_value="Anzeigen" />
+                    <list_entry value="tourism" display_value="Tourism" pl.display_value="Turystyka" de.display_value="Tourismus" />
+                    <list_entry value="art" display_value="Art" pl.display_value="Sztuka" de.display_value="Kunst" />
+                    <list_entry value="geography" display_value="Geography" pl.display_value="Geografia" de.display_value="Geografie" />
+                    <list_entry value="geology" display_value="Geology" pl.display_value="Geologia" de.display_value="Geologie" />
+                    <list_entry value="technology" display_value="Technology" pl.display_value="Technologia" de.display_value="Technologie" />
+                    <list_entry value="sight" display_value="Sight (general)" pl.display_value="O miejscu (ogólna)" de.display_value="Über den Ort (Allgemeines)" />
+                    <list_entry value="sport" display_value="Sport" pl.display_value="Sport" de.display_value="Sport" />
+                    <list_entry value="astronomy" display_value="Astronomy" pl.display_value="Astronomia" de.display_value="Astronomie" />
+                    <list_entry value="planet_walk" display_value="Planet walk" pl.display_value="Spacer planetarny" de.display_value="Planetenwanderweg" />
+                    <list_entry value="hazard" display_value="Hazard" pl.display_value="Zagrożenie" de.display_value="Gefahr" />
+                    <list_entry value="rules" display_value="Rules" pl.display_value="Regulamin" de.display_value="Regeln" />
+                    <list_entry value="public_transport" display_value="Public transport" pl.display_value="Rozkład jazdy" de.display_value="Öffentliche Verkehrsmittel" />
+                    <list_entry value="communication" display_value="Communication" pl.display_value="Komunikacyjna" de.display_value="Kommunikation" />
+                    <list_entry value="welcome_sign" display_value="Welcome sign" pl.display_value="Witacz" de.display_value="Willkommensschild" />
                 </combo>
                 <reference ref="desc" />
                 <space />
                 <reference ref="support" />
                 <reference ref="operator_ref" />
             </item>
-            <item name="Tactile model" pl.name="Model dotykowy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/information.svg" type="node" preset_name_label="true">
+            <item name="Tactile model" pl.name="Model dotykowy" de.name="Modell der Gebäude und Umgebung" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/information.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:information=tactile_model" />
                 <key key="tourism" value="information" />
                 <key key="information" value="tactile_model" />
                 <space />
-                <label text="Model of buildings and surroundings that can be explored with fingers." />
+                <label text="Model of buildings and surroundings that can be explored with fingers." pl.text="Model budynków i otoczenia, który można eksplorować palcami." de.text="Modell von Gebäuden und ihrer Umgebung, das mit den Fingern erkundet werden kann." />
                 <space />
                 <reference ref="braille" />
                 <reference ref="material_color" />
