@@ -1145,19 +1145,19 @@
     <chunk id="crossing_markings">
         <list_entry value="no" display_value="None" pl.display_value="Brak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-unmarked.svg" icon_size="32" />
         <list_entry value="yes" display_value="Yes" pl.display_value="Tak" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" icon_size="32" />
-        <list_entry value="lines" display_value="Lines" pl.display_value="Linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines.svg" icon_size="32" />
-        <list_entry value="lines:paired" display_value="Paired lines" pl.display_value="Podwójne linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines-paired.svg" icon_size="32" />
-        <list_entry value="dashes" display_value="Dashes" pl.display_value="Przerywane linie" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dashes.svg" icon_size="32" />
-        <list_entry value="dots" display_value="Dots" pl.display_value="Linie z „kropek”" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dots.svg" icon_size="32" />
-        <list_entry value="zebra" display_value="Zebra" pl.display_value="Zebra (pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra.svg" icon_size="32" />
-        <list_entry value="zebra:double" display_value="Double zebra" pl.display_value="Podwójna zebra (podwójne pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-double.svg" icon_size="32" />
-        <list_entry value="zebra:paired" display_value="Paired zebra" pl.display_value="Zebra parami (pasy parami)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-paired.svg" icon_size="32" />
-        <list_entry value="zebra:bicolour" display_value="Bicolour zebra" pl.display_value="Dwukolorowa zebra (dwukolorowe pasy)" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-bicolour.svg" icon_size="32" />
-        <list_entry value="ladder" display_value="Ladder" pl.display_value="Drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder.svg" icon_size="32" />
-        <list_entry value="ladder:skewed" display_value="Skewed ladder" pl.display_value="Przekrzywiona drabinka" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-skewed.svg" icon_size="32" />
-        <list_entry value="ladder:paired" display_value="Paired ladder" pl.display_value="Drabinka parami" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-paired.svg" icon_size="32" />
-        <list_entry value="surface" display_value="Surface" pl.display_value="Nawierzchnia" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-surface.svg" icon_size="32" />
-        <list_entry value="pictograms" display_value="Pictograms" pl.display_value="Piktogramy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" icon_size="32" />
+        <list_entry value="lines" display_value="Lines" pl.display_value="Linie" de.display_value="durchgezogene Linien" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines.svg" icon_size="32" />
+        <list_entry value="lines:paired" display_value="Paired lines" pl.display_value="Podwójne linie" de.display_value="Doppelte Linien" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-lines-paired.svg" icon_size="32" />
+        <list_entry value="dashes" display_value="Dashes" pl.display_value="Przerywane linie" de.display_value="Striche" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dashes.svg" icon_size="32" />
+        <list_entry value="dots" display_value="Dots" pl.display_value="Linie z „kropek”" de.display_value="Punkte" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-dots.svg" icon_size="32" />
+        <list_entry value="zebra" display_value="Zebra" pl.display_value="Zebra (pasy)" de.display_value="Zebra" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra.svg" icon_size="32" />
+        <list_entry value="zebra:double" display_value="Double zebra" pl.display_value="Zebra rodzielona pośrodku (podwójne pasy)" de.display_value="Ähnlich wie zebra, aber in der Mitte geteilt." icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-double.svg" icon_size="32" />
+        <list_entry value="zebra:paired" display_value="Paired zebra" pl.display_value="Zebra parami (pasy parami)" de.display_value="Ein Zebrastreifen, bei dem jeder dritte Balken weggelassen wurde" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-paired.svg" icon_size="32" />
+        <list_entry value="zebra:bicolour" display_value="Bicolour zebra" pl.display_value="Dwukolorowa zebra (dwukolorowe pasy)" de.display_value="Zweifarbiges Zebra" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-zebra-bicolour.svg" icon_size="32" />
+        <list_entry value="ladder" display_value="Ladder" pl.display_value="Drabinka" de.display_value="Leiter" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder.svg" icon_size="32" />
+        <list_entry value="ladder:skewed" display_value="Skewed ladder" pl.display_value="Przekrzywiona drabinka" de.display_value="Schräge Leiter" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-skewed.svg" icon_size="32" />
+        <list_entry value="ladder:paired" display_value="Paired ladder" pl.display_value="Drabinka parami" de.display_value="Leiter mit paarweisen Balken dazwischen" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-ladder-paired.svg" icon_size="32" />
+        <list_entry value="surface" display_value="Surface" pl.display_value="Nawierzchnia" de.display_value="Oberfläche" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-markings-surface.svg" icon_size="32" />
+        <list_entry value="pictograms" display_value="Pictograms" pl.display_value="Piktogramy" de.display_value="Piktogramme" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" icon_size="32" />
     </chunk>
     <chunk id="crossing_signals">
         <check key="crossing:signals" text="With signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg" />
@@ -5297,7 +5297,7 @@
                 <label text="A board with information." />
                 <space />
                 <reference ref="name" />
-                <text key="board:title" text="Board title" pl.text="Tytuł tablicy" de.text="Titel einer Informationstafel" />
+                <text key="board:title" text="Board title" pl.text="Tytuł tablicy" de.text="Titel der Informationstafel" />
                 <combo key="board_type" text="Board Content" >
                     <list_entry value="history" display_value="History" pl.display_value="Historia" de.display_value="Geschichte" />
                     <list_entry value="nature" display_value="Nature" pl.display_value="Przyroda" de.display_value="Natur" />
