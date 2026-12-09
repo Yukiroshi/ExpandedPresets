@@ -380,7 +380,7 @@
     </chunk>
     <chunk id="check_crossing_access">
         <checkgroup columns="2">
-            <check key="bicycle" text="Cross by bicycle" icon="presets/vehicle/restriction/plain/bicycle.svg" disable_off="true" />
+            <check key="bicycle" text="Cross by bicycle" icon="https://upload.wikimedia.org/wikipedia/commons/5/5a/PL_road_sign_D-6a.svg" disable_off="true" />
             <check key="horse" text="Cross on horseback" icon="presets/vehicle/restriction/plain/horse.svg" disable_off="true" />
         </checkgroup>
     </chunk>
@@ -1163,7 +1163,13 @@
         <check key="crossing:signals" text="With signals" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-signals.svg" />
     </chunk>
     <chunk id="crossing_signed">
-        <check key="crossing:signed" text="Vertical sign" pl.text="Znak pionowy" icon="presets/transport/way/dedicated_footway.svg" />
+        <check key="crossing:signed" text="Vertical sign" pl.text="Znak pionowy" de.text="Verkehrsschild Fußgängerüberweg" icon="https://upload.wikimedia.org/wikipedia/commons/f/f3/PL_road_sign_D-6.svg" />
+    </chunk>
+    <chunk id="crossing_signed_cycleway">
+        <check key="crossing:signed" text="Vertical sign" pl.text="Znak pionowy" de.text="Verkehrsschild Fußgängerüberweg" icon="https://upload.wikimedia.org/wikipedia/commons/5/5a/PL_road_sign_D-6a.svg" />
+    </chunk>
+    <chunk id="crossing_signed_both">
+        <check key="crossing:signed" text="Vertical sign" pl.text="Znak pionowy" de.text="Verkehrsschild Fußgängerüberweg" icon="https://upload.wikimedia.org/wikipedia/commons/a/ae/PL_road_sign_D-6b.svg" />
     </chunk>
     <chunk id="crossing_common">
         <checkgroup columns="3">
@@ -1174,7 +1180,7 @@
         <space />
         <checkgroup columns="3">
         <check key="crossing:island" text="With island" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/traffic-calming-island.svg" />
-        <check key="flashing_lights" text="Flashing lights" pl.text="Migające światełka" icon="https://raw.githubusercontent.com/Yukiroshi/Clean-JOSM/refs/heads/main/electric.svg" />
+        <check key="flashing_lights" text="Flashing lights" pl.text="Migające światełka" de.text="blinkende Ampel" icon="https://raw.githubusercontent.com/Yukiroshi/Clean-JOSM/refs/heads/main/electric.svg" />
         <check key="traffic_calming" text="Table" pl.text="Wyniesione przejście" value_on="table" disable_off="true" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/speed-table.svg" />
         </checkgroup>
         <space />
@@ -1903,8 +1909,8 @@
                     <list_entry value="track" display_value="Track" icon="presets/transport/way/track.svg" icon_size="32" />
                     <list_entry value="path" display_value="Path" icon="presets/transport/way/path.svg" icon_size="32" />
                     <list_entry value="bridleway" display_value="Dedicated Bridleway" icon="presets/transport/way/dedicated_bridleway.svg" icon_size="32" />
-                    <list_entry value="cycleway" display_value="Dedicated Cycleway" icon="presets/transport/way/dedicated_cycleway.svg" icon_size="32" />
-                    <list_entry value="footway" display_value="Dedicated Footway" icon="presets/transport/way/dedicated_footway.svg" icon_size="32" />
+                    <list_entry value="cycleway" display_value="Dedicated Cycleway" icon="https://upload.wikimedia.org/wikipedia/commons/3/30/PL_road_sign_C-13.svg" icon_size="32" />
+                    <list_entry value="footway" display_value="Dedicated Footway" icon="https://upload.wikimedia.org/wikipedia/commons/2/26/PL_road_sign_C-16.svg" icon_size="32" />
                     <list_entry value="steps" display_value="Steps" icon="presets/transport/way/steps.svg" icon_size="32" />
                 </combo>
                 <optional>
@@ -2127,7 +2133,7 @@
                     <check key="oneway" text="Oneway" />
                 </optional>
             </item>
-            <item name="Dedicated Cycleway" pl.name="Ścieżka dla rowerów (DDR)" icon="presets/transport/way/dedicated_cycleway.svg" type="way,closedway" preset_name_label="true">
+            <item name="Dedicated Cycleway" pl.name="Ścieżka dla rowerów (DDR)" icon="https://upload.wikimedia.org/wikipedia/commons/3/30/PL_road_sign_C-13.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:highway=cycleway" />
                 <key key="highway" value="cycleway" />
                 <optional>
@@ -2149,7 +2155,7 @@
                 </optional>
                 <reference ref="link_road_access_restrictions" />
             </item>
-            <item name="Segregated Foot- and Cycleway" pl.name="Rozdzielona ścieżka dla pieszych i rowerów (CPR)" icon="presets/transport/way/segregated_foot_cycleway.svg" type="way,closedway" preset_name_label="true">
+            <item name="Segregated Foot- and Cycleway" pl.name="Rozdzielona ścieżka dla pieszych i rowerów (CPR)" icon="https://upload.wikimedia.org/wikipedia/commons/2/2e/PL_road_sign_C-13-16a.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:highway=path" />
                 <key key="highway" value="path" />
                 <key key="bicycle" value="designated" />
@@ -2165,7 +2171,7 @@
                 </optional>
                 <reference ref="link_road_access_restrictions" />
             </item>
-            <item name="Combined Foot- and Cycleway" pl.name="Współdzielona ścieżka dla pieszych i rowerów (CPR)" icon="presets/transport/way/combined_foot_cycleway.svg" type="way,closedway" preset_name_label="true">
+            <item name="Combined Foot- and Cycleway" pl.name="Współdzielona ścieżka dla pieszych i rowerów (CPR)" icon="https://upload.wikimedia.org/wikipedia/commons/e/ee/PL_road_sign_C-13-16.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:highway=path" />
                 <key key="highway" value="path" />
                 <key key="bicycle" value="designated" />
@@ -2182,7 +2188,7 @@
                 </optional>
                 <reference ref="link_road_access_restrictions" />
             </item>
-            <item name="Dedicated Footway" icon="presets/transport/way/dedicated_footway.svg" type="way,closedway" preset_name_label="true">
+            <item name="Dedicated Footway" icon="https://upload.wikimedia.org/wikipedia/commons/2/26/PL_road_sign_C-16.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:highway=footway" />
                 <key key="highway" value="footway" />
                 <optional>
@@ -2267,7 +2273,7 @@
             </item>
         </group>
         <group name="Waypoints" icon="presets/vehicle/waypoints.svg">
-            <item name="Pedestrian Crossing" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" type="node" preset_name_label="true" match_expression="highway=crossing -(bicycle=yes | designated)">
+            <item name="Pedestrian Crossing" icon="https://upload.wikimedia.org/wikipedia/commons/f/f3/PL_road_sign_D-6.svg" type="node" preset_name_label="true" match_expression="highway=crossing -(bicycle=yes | designated)">
                 <link wiki="Tag:highway=crossing" />
                 <key key="highway" value="crossing" />
                 <space />
@@ -2281,12 +2287,12 @@
                 <space />
                 <reference ref="check_crossing_access" />
             </item>
-            <item name="Pedestrian and Bicycle Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing-pictogram.svg" type="node" preset_name_label="true">
+            <item name="Pedestrian and Bicycle Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" icon="https://upload.wikimedia.org/wikipedia/commons/a/ae/PL_road_sign_D-6b.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:highway=crossing" />
                 <key key="highway" value="crossing" />
                 <key key="bicycle" value="yes" />
                 <space />
-                <reference ref="crossing_signed" />
+                <reference ref="crossing_signed_both" />
                 <space />
                 <check key="crossing:markings" text="Markings" default="on" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" />
                 <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" values_searchable="true" values_sort="false">
@@ -4281,7 +4287,7 @@
                 <reference ref="link_contact_address_payment" />
             </item>
         </group>
-        <group name="Bicycle" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/bicycle-ride.svg">
+        <group name="Bicycle" icon="https://upload.wikimedia.org/wikipedia/commons/3/30/PL_road_sign_C-13.svg">
             <item name="Parking" name_context="bicycle" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/bicycle-parked.svg" type="node,way,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:amenity=bicycle_parking" />
                 <key key="amenity" value="bicycle_parking" />
