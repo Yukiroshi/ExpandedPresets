@@ -306,14 +306,14 @@
         <list_entry value="no" display_value="None" pl.display_value="Brak" />
     </chunk>
     <chunk id="cycleway_road">
-        <combo key="cycleway" text="Cycleway" values_context="cycleway" match="key" >
+        <combo key="cycleway" text="Cycleway" values_context="cycleway" match="keyvalue" >
             <reference ref="cycleway_road_values" />
         </combo>
-        <combo key="cycleway:left" text="Cycleway left" values_context="cycleway" match="key" >
+        <combo key="cycleway:left" text="Cycleway left" values_context="cycleway" match="keyvalue" >
             <reference ref="cycleway_road_values" />
         </combo>
         <check key="cycleway:left:oneway" text="Oneway in opposite direction on left side" pl.text="Jednokierunkowa w przeciwnym kierunku po lewej stronie" value_on="-1" disable_off="true" />
-        <combo key="cycleway:right" text="Cycleway right" values_context="cycleway" match="key" >
+        <combo key="cycleway:right" text="Cycleway right" values_context="cycleway" match="keyvalue" >
             <reference ref="cycleway_road_values" />
         </combo>
         <check key="cycleway:right:oneway" text="Oneway in opposite direction on right side" pl.text="Jednokierunkowa w przeciwnym kierunku po prawej stronie" value_on="-1" disable_off="true" />
@@ -2084,11 +2084,13 @@
                 <combo key="horse" text="Horse" values="yes,official,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
                 <reference ref="link_road_access_restrictions" />
             </item>
-            <item name="Path" icon="presets/transport/way/path.svg" type="way,closedway" preset_name_label="true">
+            <item name="Path" icon="presets/transport/way/path.svg" type="way,closedway" preset_name_label="true" match_expression="highway=path -(path=crossing | segregated)">
                 <link wiki="Tag:highway=path" />
                 <key key="highway" value="path" />
-                <reference ref="name_layer" />
+                <space />
+                <reference ref="name" />
                 <reference ref="surface_smoothness" />
+                <reference ref="layer" />
                 <reference ref="highway_yesno_incline_oneway_lit_width" />
                 <combo key="sac_scale" text="SAC Scale" values_searchable="true" values_sort="false">
                     <list_entry value="strolling" display_value="Smooth strolling trail" short_description="Smooth trail with no obstacles usually wide enough to be walked side-by-side. No exposed areas. Terrain level; no risk of falling or tripping over minor obstacles." />
@@ -2114,7 +2116,126 @@
                 <reference ref="link_road_access_restrictions" />
             </item>
             <separator />
-
+            <item name="Steps" icon="presets/transport/way/steps.svg" type="way" preset_name_label="true">
+                <link wiki="Tag:highway=steps" />
+                <key key="highway" value="steps" />
+                <space />
+                <reference ref="name" />
+                <reference ref="surface_smoothness" />
+                <reference ref="layer" />
+                <combo key="level" text="Storeys" values="1;2,0;1,-1;0,-2;-1,1.5;2,1;1.5,0.5;1,0;0.5,-0.5;0,-1;-0.5,-1.5;-1,-2;-1.5" values_sort="false" values_no_i18n="true" />
+                <text key="step_count" text="Amount of Steps" />
+                <space />
+                <check key="ramp" text="Ramp" />
+                <checkgroup columns="2">
+                    <check key="ramp:stroller" text="Stroller ramp" />
+                    <check key="ramp:bicycle" text="Bicycle ramp" />
+                </checkgroup>
+                <combo key="ramp:wheelchair" text="Wheelchair ramp" values="yes,limited,no" icon="presets/shop/medical_supply.svg" />
+                <combo key="ramp:luggage" text="Luggage ramp" values="yes,automatic,manual,no" />
+                <space />
+                <check key="handrail" text="Handrail" />
+                <checkgroup columns="3">
+                    <check key="handrail:left" text="Left handrail" />
+                    <check key="handrail:center" text="Center handrail" />
+                    <check key="handrail:right" text="Right handrail" />
+                </checkgroup>
+                <space />
+                <combo key="conveying" text="Escalator" values="yes,forward,backward,reversible" />
+                <space />
+                <reference ref="highway_yesno_incline_oneway_lit_width" />
+            </item>
+            <item name="Dedicated Footway" icon="https://upload.wikimedia.org/wikipedia/commons/2/26/PL_road_sign_C-16.svg" type="way,closedway" preset_name_label="true" match_expression="highway=footway -footway=crossing">
+                <link wiki="Tag:highway=footway" />
+                <key key="highway" value="footway" />
+                <optional>
+                    <combo key="footway" text="Type" values_context="footway">
+                        <list_entry value="sidewalk" short_description="A footway alongside a street" />
+                        <list_entry value="crossing" short_description="A pedestrian crossing" />
+                        <list_entry value="traffic_island" short_description="Footway sections inside a crossing island" />
+                        <list_entry value="access_aisle" short_description="Marked footpath in a parking lot" />
+                        <list_entry value="alley" short_description="Access for back entrances and/or emergency access" />
+                        <list_entry value="link" short_description="Footway sections that do not exist but are necessary for routing" />
+                    </combo>
+                    <reference ref="name" />
+                    <reference ref="surface_smoothness" />
+                    <reference ref="layer" />
+                    <reference ref="highway_yesno_incline_oneway_lit_width" />
+                    <check key="segregated" text="Segregated" />
+                    <reference ref="wheelchair" />
+                    <space />
+                    <label text="Depending on the country, several access tags are implied and do not need to be set." />
+                    <label text="Globally, `foot=designated` is implied." />
+                    <combo key="bicycle" text="Bicycle" values="yes,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
+                    <combo key="ski" text="Ski" values="yes,official,designated,permissive,private,no" values_sort="false" />
+                    <combo key="snowmobile" text="Snowmobile" values="yes,official,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
+                    <combo key="dog" text="Dog" values="yes,leashed,unleashed,official,designated,permissive,permit,private,no" values_sort="false" match="key" />
+                    <combo key="horse" text="Horse" values="yes,official,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
+                    <combo key="vehicle" text="All vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" />
+                    <combo key="motor_vehicle" text="Motor vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" match="key" />
+                </optional>
+                <reference ref="link_road_access_restrictions" />
+            </item>
+            <separator />
+            <item name="Combined Foot- and Cycleway" pl.name="Współdzielona ścieżka dla pieszych i rowerów (CPR)" icon="https://upload.wikimedia.org/wikipedia/commons/e/ee/PL_road_sign_C-13-16.svg" type="way,closedway" preset_name_label="true" match_expression="highway=path -path=crossing">
+                <link wiki="Tag:highway=path" />
+                <key key="highway" value="path" />
+                <key key="bicycle" value="designated" />
+                <key key="foot" value="designated" />
+                <key key="segregated" value="no" />
+                <optional>
+                    <reference ref="name" />
+                    <reference ref="surface_smoothness" />
+                    <reference ref="layer" />
+                    <reference ref="highway_yesno_incline_oneway_lit_width" />
+                    <check key="passing_places" text="Passing Places" />
+                    <space />
+                    <reference ref="wheelchair" />
+                    <reference ref="path_access_modes" />
+                </optional>
+                <reference ref="link_road_access_restrictions" />
+            </item>
+            <item name="Segregated Foot- and Cycleway" pl.name="Rozdzielona ścieżka dla pieszych i rowerów (CPR)" icon="https://upload.wikimedia.org/wikipedia/commons/2/2e/PL_road_sign_C-13-16a.svg" type="way,closedway" preset_name_label="true" match_expression="highway=path -path=crossing">
+                <link wiki="Tag:highway=path" />
+                <key key="highway" value="path" />
+                <key key="bicycle" value="designated" />
+                <key key="foot" value="designated" />
+                <key key="segregated" value="yes" />
+                <optional>
+                    <reference ref="name" />
+                    <reference ref="surface_smoothness" />
+                    <reference ref="layer" />
+                    <reference ref="highway_yesno_incline_oneway_lit_width" />
+                    <space />
+                    <reference ref="wheelchair" />
+                    <reference ref="path_access_modes" />
+                </optional>
+                <reference ref="link_road_access_restrictions" />
+            </item>
+            <separator />
+            <item name="Dedicated Cycleway" pl.name="Ścieżka dla rowerów (DDR)" icon="https://upload.wikimedia.org/wikipedia/commons/3/30/PL_road_sign_C-13.svg" type="way,closedway" preset_name_label="true" match_expression="highway=cycleway -cycleway=crossing">
+                <link wiki="Tag:highway=cycleway" />
+                <key key="highway" value="cycleway" />
+                <optional>
+                    <reference ref="name" />
+                    <reference ref="surface_smoothness" />
+                    <reference ref="layer" />
+                    <reference ref="highway_yesno_incline_oneway_lit_width" />
+                    <check key="segregated" text="Segregated" />
+                    <space />
+                    <label text="Depending on the country, several access tags are implied and do not need to be set." />
+                    <label text="Globally, `bicycle=designated` is implied." />
+                    <combo key="foot" text="Pedestrians" values="yes,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
+                    <reference ref="wheelchair" />
+                    <combo key="ski" text="Ski" values="yes,official,designated,permissive,private,no" values_sort="false" />
+                    <combo key="snowmobile" text="Snowmobile" values="yes,official,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
+                    <combo key="dog" text="Dog" values="yes,leashed,unleashed,official,designated,permissive,permit,private,no" values_sort="false" match="key" />
+                    <combo key="horse" text="Horse" values="yes,permissive,destination,delivery,permit,private,no" values_sort="false" />
+                    <combo key="vehicle" text="All vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" />
+                    <combo key="motor_vehicle" text="Motor vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" match="key" />
+                </optional>
+                <reference ref="link_road_access_restrictions" />
+            </item>
             <item name="Cycle Lane/Track" icon="presets/transport/way/cycle_lane_track.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Bicycle" />
                 <space />
@@ -2133,128 +2254,13 @@
                     <check key="oneway" text="Oneway" />
                 </optional>
             </item>
-            <item name="Dedicated Cycleway" pl.name="Ścieżka dla rowerów (DDR)" icon="https://upload.wikimedia.org/wikipedia/commons/3/30/PL_road_sign_C-13.svg" type="way,closedway" preset_name_label="true">
-                <link wiki="Tag:highway=cycleway" />
-                <key key="highway" value="cycleway" />
-                <optional>
-                    <reference ref="name_layer" />
-                    <reference ref="surface_smoothness" />
-                    <reference ref="highway_yesno_incline_oneway_lit_width" />
-                    <check key="segregated" text="Segregated" />
-                    <space />
-                    <label text="Depending on the country, several access tags are implied and do not need to be set." />
-                    <label text="Globally, `bicycle=designated` is implied." />
-                    <combo key="foot" text="Pedestrians" values="yes,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
-                    <reference ref="wheelchair" />
-                    <combo key="ski" text="Ski" values="yes,official,designated,permissive,private,no" values_sort="false" />
-                    <combo key="snowmobile" text="Snowmobile" values="yes,official,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
-                    <combo key="dog" text="Dog" values="yes,leashed,unleashed,official,designated,permissive,permit,private,no" values_sort="false" match="key" />
-                    <combo key="horse" text="Horse" values="yes,permissive,destination,delivery,permit,private,no" values_sort="false" />
-                    <combo key="vehicle" text="All vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" />
-                    <combo key="motor_vehicle" text="Motor vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" match="key" />
-                </optional>
-                <reference ref="link_road_access_restrictions" />
-            </item>
-            <item name="Segregated Foot- and Cycleway" pl.name="Rozdzielona ścieżka dla pieszych i rowerów (CPR)" icon="https://upload.wikimedia.org/wikipedia/commons/2/2e/PL_road_sign_C-13-16a.svg" type="way,closedway" preset_name_label="true">
-                <link wiki="Tag:highway=path" />
-                <key key="highway" value="path" />
-                <key key="bicycle" value="designated" />
-                <key key="foot" value="designated" />
-                <key key="segregated" value="yes" />
-                <optional>
-                    <reference ref="name_layer" />
-                    <reference ref="surface_smoothness" />
-                    <reference ref="highway_yesno_incline_oneway_lit_width" />
-                    <space />
-                    <reference ref="wheelchair" />
-                    <reference ref="path_access_modes" />
-                </optional>
-                <reference ref="link_road_access_restrictions" />
-            </item>
-            <item name="Combined Foot- and Cycleway" pl.name="Współdzielona ścieżka dla pieszych i rowerów (CPR)" icon="https://upload.wikimedia.org/wikipedia/commons/e/ee/PL_road_sign_C-13-16.svg" type="way,closedway" preset_name_label="true">
-                <link wiki="Tag:highway=path" />
-                <key key="highway" value="path" />
-                <key key="bicycle" value="designated" />
-                <key key="foot" value="designated" />
-                <key key="segregated" value="no" />
-                <optional>
-                    <reference ref="name_layer" />
-                    <reference ref="surface_smoothness" />
-                    <reference ref="highway_yesno_incline_oneway_lit_width" />
-                    <check key="passing_places" text="Passing Places" />
-                    <space />
-                    <reference ref="wheelchair" />
-                    <reference ref="path_access_modes" />
-                </optional>
-                <reference ref="link_road_access_restrictions" />
-            </item>
-            <item name="Dedicated Footway" icon="https://upload.wikimedia.org/wikipedia/commons/2/26/PL_road_sign_C-16.svg" type="way,closedway" preset_name_label="true">
-                <link wiki="Tag:highway=footway" />
-                <key key="highway" value="footway" />
-                <optional>
-                    <combo key="footway" text="Type" values_context="footway">
-                        <list_entry value="sidewalk" short_description="A footway alongside a street" />
-                        <list_entry value="crossing" short_description="A pedestrian crossing" />
-                        <list_entry value="traffic_island" short_description="Footway sections inside a crossing island" />
-                        <list_entry value="access_aisle" short_description="Marked footpath in a parking lot" />
-                        <list_entry value="alley" short_description="Access for back entrances and/or emergency access" />
-                        <list_entry value="link" short_description="Footway sections that do not exist but are necessary for routing" />
-                    </combo>
-                    <reference ref="name_layer" />
-                    <reference ref="surface_smoothness" />
-                    <reference ref="highway_yesno_incline_oneway_lit_width" />
-                    <check key="segregated" text="Segregated" />
-                    <reference ref="wheelchair" />
-                    <space />
-                    <label text="Depending on the country, several access tags are implied and do not need to be set." />
-                    <label text="Globally, `foot=designated` is implied." />
-                    <combo key="bicycle" text="Bicycle" values="yes,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
-                    <combo key="ski" text="Ski" values="yes,official,designated,permissive,private,no" values_sort="false" />
-                    <combo key="snowmobile" text="Snowmobile" values="yes,official,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
-                    <combo key="dog" text="Dog" values="yes,leashed,unleashed,official,designated,permissive,permit,private,no" values_sort="false" match="key" />
-                    <combo key="horse" text="Horse" values="yes,official,designated,permissive,destination,delivery,permit,private,no" values_sort="false" />
-                    <combo key="vehicle" text="All vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" />
-                    <combo key="motor_vehicle" text="Motor vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" match="key" />
-                </optional>
-                <reference ref="link_road_access_restrictions" />
-            </item>
-            <item name="Steps" icon="presets/transport/way/steps.svg" type="way" preset_name_label="true">
-                <link wiki="Tag:highway=steps" />
-                <key key="highway" value="steps" />
-                <optional>
-                    <reference ref="name" />
-                    <combo key="level" text="Storeys" values="1;2,0;1,-1;0,-2;-1,1.5;2,1;1.5,0.5;1,0;0.5,-0.5;0,-1;-0.5,-1.5;-1,-2;-1.5" values_sort="false" values_no_i18n="true" />
-                    <reference ref="layer" />
-                    <reference ref="surface" />
-                    <text key="step_count" text="Amount of Steps" />
-                    <space />
-                    <check key="ramp" text="Ramp" />
-                    <checkgroup columns="2">
-                        <check key="ramp:stroller" text="Stroller ramp" />
-                        <check key="ramp:bicycle" text="Bicycle ramp" />
-                    </checkgroup>
-                    <combo key="ramp:wheelchair" text="Wheelchair ramp" values="yes,limited,no" icon="presets/shop/medical_supply.svg" />
-                    <combo key="ramp:luggage" text="Luggage ramp" values="yes,automatic,manual,no" />
-                    <space />
-                    <check key="handrail" text="Handrail" />
-                    <checkgroup columns="3">
-                        <check key="handrail:left" text="Left handrail" />
-                        <check key="handrail:center" text="Center handrail" />
-                        <check key="handrail:right" text="Right handrail" />
-                    </checkgroup>
-                    <space />
-                    <combo key="conveying" text="Escalator" values="yes,forward,backward,reversible" />
-                    <space />
-                    <reference ref="highway_yesno_incline_oneway_lit_width" />
-                </optional>
-            </item>
-            <separator />
             <item name="Dedicated Bridleway" icon="presets/transport/way/dedicated_bridleway.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:highway=bridleway" />
                 <key key="highway" value="bridleway" />
-                <reference ref="name_layer" />
+                <reference ref="name" />
                 <text key="maxspeed" text="Max. speed (km/h)" />
                 <reference ref="surface_smoothness" />
+                <reference ref="layer" />
                 <reference ref="highway_yesno_incline_oneway_lit_width" />
                 <check key="segregated" text="Segregated" />
                 <space />
@@ -2270,6 +2276,70 @@
                 <combo key="vehicle" text="All vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" />
                 <combo key="motor_vehicle" text="Motor vehicles" values="yes,destination,delivery,permissive,permit,private,agricultural,forestry,no" values_sort="false" match="key" />
                 <reference ref="link_road_access_restrictions" />
+            </item>
+            <separator />
+            <item name="Footway Crossing" pl.name="Przejście dla pieszych" icon="https://upload.wikimedia.org/wikipedia/commons/f/f3/PL_road_sign_D-6.svg" type="way,closedway" preset_name_label="true">
+                <link wiki="Tag:footway=crossing" />
+                <key key="highway" value="footway" />
+                <key key="footway" value="crossing" />
+                <space />
+                <reference ref="surface_smoothness" />
+                <reference ref="layer" />
+                <reference ref="highway_yesno_incline_oneway_lit_width" />
+                <space />
+                <reference ref="wheelchair" />
+                <space />
+                <reference ref="crossing_signed" />
+                <space />
+                <combo key="crossing:markings" text="Markings" values_searchable="true" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <space />
+                <reference ref="crossing_common" />
+            </item>
+            <item name="Cycleway Crossing" pl.name="Przejazd rowerowy" icon="https://upload.wikimedia.org/wikipedia/commons/5/5a/PL_road_sign_D-6a.svg" type="way,closedway" preset_name_label="true">
+                <link wiki="Tag:cycleway=crossing" />
+                <key key="highway" value="cycleway" />
+                <key key="cycleway" value="crossing" />
+                <space />
+                <reference ref="surface_smoothness" />
+                <reference ref="layer" />
+                <reference ref="highway_yesno_incline_oneway_lit_width" />
+                <space />
+                <reference ref="crossing_signed_cycleway" />
+                <space />
+                <combo key="crossing:markings" text="Markings" values_searchable="true" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <space />
+                <reference ref="crossing_common" />
+            </item>
+            <item name="Foot- and Cycleway Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" icon="https://upload.wikimedia.org/wikipedia/commons/a/ae/PL_road_sign_D-6b.svg" type="way,closedway" preset_name_label="true">
+                <link wiki="Tag:path=crossing" />
+                <key key="highway" value="path" />
+                <key key="path" value="crossing" />
+                <key key="bicycle" value="designated" />
+                <key key="foot" value="designated" />
+                <space />
+                <reference ref="surface_smoothness" />
+                <reference ref="layer" />
+                <reference ref="highway_yesno_incline_oneway_lit_width" />
+                <space />
+                <check key="segregated" text="Segregated" default="on" />
+                <space />
+                <reference ref="wheelchair" />
+                <space />
+                <reference ref="crossing_signed_both" />
+                <space />
+                <check key="crossing:markings" text="Markings" default="on" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" />
+                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" values_searchable="true" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" values_searchable="true" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <space />
+                <reference ref="crossing_common" />
             </item>
         </group>
         <group name="Waypoints" icon="presets/vehicle/waypoints.svg">
