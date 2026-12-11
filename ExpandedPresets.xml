@@ -2278,7 +2278,7 @@
                 <reference ref="link_road_access_restrictions" />
             </item>
             <separator />
-            <item name="Footway Crossing" pl.name="Przejście dla pieszych" icon="https://upload.wikimedia.org/wikipedia/commons/f/f3/PL_road_sign_D-6.svg" type="way,closedway" preset_name_label="true">
+            <item name="Footway Crossing" pl.name="Przejście dla pieszych" de.name="Fußgängerüberweg" icon="https://upload.wikimedia.org/wikipedia/commons/f/f3/PL_road_sign_D-6.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:footway=crossing" />
                 <key key="highway" value="footway" />
                 <key key="footway" value="crossing" />
@@ -2297,24 +2297,7 @@
                 <space />
                 <reference ref="crossing_common" />
             </item>
-            <item name="Cycleway Crossing" pl.name="Przejazd rowerowy" icon="https://upload.wikimedia.org/wikipedia/commons/5/5a/PL_road_sign_D-6a.svg" type="way,closedway" preset_name_label="true">
-                <link wiki="Tag:cycleway=crossing" />
-                <key key="highway" value="cycleway" />
-                <key key="cycleway" value="crossing" />
-                <space />
-                <reference ref="surface_smoothness" />
-                <reference ref="layer" />
-                <reference ref="highway_yesno_incline_oneway_lit_width" />
-                <space />
-                <reference ref="crossing_signed_cycleway" />
-                <space />
-                <combo key="crossing:markings" text="Markings" values_searchable="true" values_sort="false">
-                    <reference ref="crossing_markings" />
-                </combo>
-                <space />
-                <reference ref="crossing_common" />
-            </item>
-            <item name="Foot- and Cycleway Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" icon="https://upload.wikimedia.org/wikipedia/commons/a/ae/PL_road_sign_D-6b.svg" type="way,closedway" preset_name_label="true">
+            <item name="Foot- and Cycleway Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" de.name="Fuß- und Radfahrerüberweg" icon="https://upload.wikimedia.org/wikipedia/commons/a/ae/PL_road_sign_D-6b.svg" type="way,closedway" preset_name_label="true">
                 <link wiki="Tag:path=crossing" />
                 <key key="highway" value="path" />
                 <key key="path" value="crossing" />
@@ -2332,10 +2315,27 @@
                 <reference ref="crossing_signed_both" />
                 <space />
                 <check key="crossing:markings" text="Markings" default="on" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" />
-                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" values_searchable="true" values_sort="false">
+                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" de.text="Markierung auf dem Gehweg" values_searchable="true" values_sort="false">
                     <reference ref="crossing_markings" />
                 </combo>
-                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" values_searchable="true" values_sort="false">
+                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" de.text="Markierung auf Radweg" values_searchable="true" values_sort="false">
+                    <reference ref="crossing_markings" />
+                </combo>
+                <space />
+                <reference ref="crossing_common" />
+            </item>
+            <item name="Cycleway Crossing" pl.name="Przejazd rowerowy" de.name="Radfahrerüberweg" icon="https://upload.wikimedia.org/wikipedia/commons/5/5a/PL_road_sign_D-6a.svg" type="way,closedway" preset_name_label="true">
+                <link wiki="Tag:cycleway=crossing" />
+                <key key="highway" value="cycleway" />
+                <key key="cycleway" value="crossing" />
+                <space />
+                <reference ref="surface_smoothness" />
+                <reference ref="layer" />
+                <reference ref="highway_yesno_incline_oneway_lit_width" />
+                <space />
+                <reference ref="crossing_signed_cycleway" />
+                <space />
+                <combo key="crossing:markings" text="Markings" values_searchable="true" values_sort="false">
                     <reference ref="crossing_markings" />
                 </combo>
                 <space />
@@ -2365,10 +2365,10 @@
                 <reference ref="crossing_signed_both" />
                 <space />
                 <check key="crossing:markings" text="Markings" default="on" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/crossing.svg" />
-                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" values_searchable="true" values_sort="false">
+                <combo key="footway:crossing:markings" text="Footway markings" pl.text="Oznaczenia przejścia" de.text="Markierung auf dem Gehweg" values_searchable="true" values_sort="false">
                     <reference ref="crossing_markings" />
                 </combo>
-                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" values_searchable="true" values_sort="false">
+                <combo key="cycleway:crossing:markings" text="Cycleway markings" pl.text="Oznaczenia przejazdu" de.text="Markierung auf Radweg" values_searchable="true" values_sort="false">
                     <reference ref="crossing_markings" />
                 </combo>
                 <space />
