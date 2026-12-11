@@ -277,7 +277,7 @@
         <combo key="sidewalk" text="Sidewalk" values="both,left,right,no,separate" values_context="sidewalk" />
     </chunk>
     <chunk id="highway_max">
-        <reference ref="maxwidth" />
+        <reference ref="maxweight" />
         <reference ref="maxaxleload" />
         <space />
         <reference ref="maxheight" />
