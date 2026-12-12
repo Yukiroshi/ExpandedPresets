@@ -2357,7 +2357,7 @@
                 <space />
                 <reference ref="check_crossing_access" />
             </item>
-            <item name="Pedestrian and Bicycle Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" icon="https://upload.wikimedia.org/wikipedia/commons/a/ae/PL_road_sign_D-6b.svg" type="node" preset_name_label="true">
+            <item name="Pedestrian and Bicycle Crossing" pl.name="Przejście dla pieszych i przejazd rowerowy" de.name="Fußgänger- und Fahrradüberweg" icon="https://upload.wikimedia.org/wikipedia/commons/a/ae/PL_road_sign_D-6b.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:highway=crossing" />
                 <key key="highway" value="crossing" />
                 <key key="bicycle" value="yes" />
@@ -2576,7 +2576,7 @@
                 <link wiki="Tag:highway=turning_loop" />
                 <key key="highway" value="turning_loop" />
             </item>
-            <item name="Dead End" pl.name="Ślepy koniec" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/noexit.svg" type="node" preset_name_label="true">
+            <item name="Dead End" pl.name="Ślepy koniec" de.name="Sackgasse" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/noexit.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:noexit" />
                 <key key="noexit" value="yes" />
             </item>
