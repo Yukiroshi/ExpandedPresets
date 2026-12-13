@@ -679,7 +679,7 @@
         <text key="taxon" text="Taxon" />
     </chunk>
     <chunk id="leaf">
-        <combo key="leaf_type" text="Leaf type" values="broadleaved,needleleaved,leafless,palm" values_searchable="true" values_sort="false">
+        <combo key="leaf_type" text="Leaf type" values_searchable="true" values_sort="false">
             <list_entry value="broadleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" icon_size="32" />
             <list_entry value="needleleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-needleleaved.svg" icon_size="32" />
             <list_entry value="palm" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-palm.svg" icon_size="32" />
@@ -695,7 +695,7 @@
         </combo>
     </chunk>
     <chunk id="leaf_without_mixed">
-        <combo key="leaf_type" text="Leaf type" values="broadleaved,needleleaved,leafless,palm" values_searchable="true" values_sort="false">
+        <combo key="leaf_type" text="Leaf type" values_searchable="true" values_sort="false">
             <list_entry value="broadleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" icon_size="32" />
             <list_entry value="needleleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-needleleaved.svg" icon_size="32" />
             <list_entry value="palm" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-palm.svg" icon_size="32" />
@@ -13513,7 +13513,7 @@
                 <space />
                 <reference ref="name_alt_old" />
                 <text key="start_date" text="Start of growth" pl.text="Początek rozwoju drzewa" />
-                <check key="dead" text="Dead tree" pl.text="Martwe drzewo" disable_off="true" />
+                <check key="dead" text="Dead tree" pl.text="Martwe drzewo" de.text="Toter Baum" disable_off="true" />
                 <preset_link preset_name="Species Wiki" />
             </item>
             <item name="Tree Row" icon="presets/landmark/tree_row.svg" type="way" preset_name_label="true">
