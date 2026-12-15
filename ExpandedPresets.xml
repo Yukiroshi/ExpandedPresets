@@ -13497,12 +13497,12 @@
                 <space />
                 <reference ref="leaf_without_mixed" />
                 <combo key="denotation" text="Denotation" values_searchable="true" values_context="tree denotation">
-                    <list_entry value="landmark" short_description="Trees remarkable due to its size or prominent location, usually visible from great distances and useful for navigation." />
-                    <list_entry value="natural_monument" short_description="Especially old tree, often with a particular shape. Usually protected for its uniqueness." />
-                    <list_entry value="avenue" short_description="Trees aligned along a road." />
-                    <list_entry value="urban" short_description="Trees found within settlements, e.g. in parks or spread through residential areas." />
-                    <list_entry value="agricultural" short_description="Trees in agricultural use." />
-                    <list_entry value="memorial" short_description="Trees planted in memory of someone or something." />
+                    <list_entry value="landmark" short_description="Trees remarkable due to its size or prominent location, usually visible from great distances and useful for navigation."/>
+                    <list_entry value="natural_monument" short_description="Especially old tree, often with a particular shape. Usually protected for its uniqueness."/>
+                    <list_entry value="avenue" short_description="Trees aligned along a road."/>
+                    <list_entry value="urban" short_description="Trees found within settlements, e.g. in parks or spread through residential areas."/>
+                    <list_entry value="agricultural" short_description="Trees in agricultural use."/>
+                    <list_entry value="memorial" pl.name="Upamiętnienie" de.name="Gedenkbaum" short_description="Trees planted in memory of someone or something." pl.short_description="Drzewa posadzone w pamięci kogoś lub czegoś." de.short_description="Bäume, die zum Gedenken an jemanden oder etwas gepflanzt wurden." />
                 </combo>
                 <space />
                 <reference ref="genus_species_taxon" />
@@ -13512,7 +13512,7 @@
                 <reference ref="circumference" />
                 <space />
                 <reference ref="name_alt_old" />
-                <text key="start_date" text="Start of growth" pl.text="Początek rozwoju drzewa" />
+                <text key="start_date" text="Start of growth" pl.text="Początek rozwoju drzewa" de.text="Datum der Pflanzung" />
                 <check key="dead" text="Dead tree" pl.text="Martwe drzewo" de.text="Toter Baum" disable_off="true" />
                 <preset_link preset_name="Species Wiki" />
             </item>
