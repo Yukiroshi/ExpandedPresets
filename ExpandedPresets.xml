@@ -678,34 +678,64 @@
         <text key="species" text="Species" />
         <text key="taxon" text="Taxon" />
     </chunk>
+    <chunk id="mixed">
+        <list_entry value="mixed" />
+    </chunk>
+    <chunk id="broadleaved">
+        <list_entry value="broadleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" icon_size="32" />
+    </chunk>
+    <chunk id="needleleaved">
+        <list_entry value="needleleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-needleleaved.svg" icon_size="32" />
+    </chunk>
+    <chunk id="leafless">
+        <list_entry value="leafless" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-leafless.svg" icon_size="32" />
+    </chunk>
+    <chunk id="leaf_deciduous">
+        <list_entry value="deciduous" short_description="Plants that are leafless for a certain period during the year." />
+    </chunk>
+    <chunk id="leaf_evergreen">
+        <list_entry value="evergreen" short_description="Plants that are never entirely without green foliage." />
+    </chunk>
+    <chunk id="leaf_semi_deciduous">
+        <list_entry value="semi_deciduous" short_description="Plants that lose their foliage for a very short period, when old leaves fall off and new foliage growth is starting." />
+    </chunk>
+    <chunk id="leaf_semi_evergreen">
+        <list_entry value="semi_evergreen" short_description="Plants that lose most, but not all, of their foliage for a fraction of the year." />
+    </chunk>
+    <chunk id="leaf_cycle">
+        <combo key="leaf_cycle" text="Leaf cycle" values_searchable="true">
+            <reference ref="leaf_deciduous" />
+            <reference ref="leaf_evergreen" />
+            <reference ref="leaf_semi_deciduous" />
+            <reference ref="leaf_semi_evergreen" />
+        </combo>
+    </chunk>
     <chunk id="leaf">
         <combo key="leaf_type" text="Leaf type" values_searchable="true" values_sort="false">
-            <list_entry value="broadleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" icon_size="32" />
-            <list_entry value="needleleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-needleleaved.svg" icon_size="32" />
-            <list_entry value="palm" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-palm.svg" icon_size="32" />
-            <list_entry value="leafless" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-leafless.svg" icon_size="32" />
-            <list_entry value="mixed" />
+            <reference ref="broadleaved" />
+            <reference ref="needleleaved" />
+            <reference ref="leafless" />
+            <reference ref="mixed" />
         </combo>
         <combo key="leaf_cycle" text="Leaf cycle" values_searchable="true">
-            <list_entry value="deciduous" short_description="Plants that are leafless for a certain period during the year." />
-            <list_entry value="evergreen" short_description="Plants that are never entirely without green foliage." />
-            <list_entry value="semi_deciduous" short_description="Plants that lose their foliage for a very short period, when old leaves fall off and new foliage growth is starting." />
-            <list_entry value="semi_evergreen" short_description="Plants that lose most, but not all, of their foliage for a fraction of the year." />
-            <list_entry value="mixed" short_description="Habitat with evergreen and deciduous vegetation." />
+            <reference ref="leaf_deciduous" />
+            <reference ref="leaf_evergreen" />
+            <reference ref="leaf_semi_deciduous" />
+            <reference ref="leaf_semi_evergreen" />
+            <list_entry value="mixed" />
         </combo>
     </chunk>
     <chunk id="leaf_without_mixed">
         <combo key="leaf_type" text="Leaf type" values_searchable="true" values_sort="false">
-            <list_entry value="broadleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" icon_size="32" />
-            <list_entry value="needleleaved" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-needleleaved.svg" icon_size="32" />
-            <list_entry value="palm" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-palm.svg" icon_size="32" />
-            <list_entry value="leafless" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-leafless.svg" icon_size="32" />
+            <reference ref="broadleaved" />
+            <reference ref="needleleaved" />
+            <reference ref="leafless" />
         </combo>
         <combo key="leaf_cycle" text="Leaf cycle" values_searchable="true">
-            <list_entry value="deciduous" short_description="Plants that are leafless for a certain period during the year." />
-            <list_entry value="evergreen" short_description="Plants that are never entirely without green foliage." />
-            <list_entry value="semi_deciduous" short_description="Plants that lose their foliage for a very short period, when old leaves fall off and new foliage growth is starting." />
-            <list_entry value="semi_evergreen" short_description="Plants that lose most, but not all, of their foliage for a fraction of the year." />
+            <reference ref="leaf_deciduous" />
+            <reference ref="leaf_evergreen" />
+            <reference ref="leaf_semi_deciduous" />
+            <reference ref="leaf_semi_evergreen" />
         </combo>
     </chunk>
     <chunk id="religious">
@@ -13473,30 +13503,20 @@
             </item>
         </group>
         <group name="Nature" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg">
-            <item name="Shrub" icon="presets/landmark/shrub.svg" type="node" preset_name_label="true">
-                <link wiki="Tag:natural=shrub" />
-                <key key="natural" value="shrub" />
+            <item name="Tree Row" icon="presets/landmark/tree_row.svg" type="way" preset_name_label="true">
+                <link wiki="Tag:natural=tree_row" />
+                <key key="natural" value="tree_row" />
                 <space />
-                <label text="A single shrub." />
+                <label text="A line of trees." />
+                <space />
+                <reference ref="leaf" />
                 <space />
                 <reference ref="genus_species_taxon" />
                 <space />
                 <reference ref="height" />
-                <space />
-                <reference ref="name_alt_old" />
-                <reference ref="start_date" />
                 <preset_link preset_name="Species Wiki" />
-                <preset_link preset_name="Shrubbery" text="Similar but different tags:" />
             </item>
-            <item name="Tree Stump" pl.name="Pień drzewa" de.name="Baumstumpf" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-stump.svg" type="node" preset_name_label="true">
-                <link wiki="Tag:natural=tree_stump" />
-                <key key="natural" value="tree_stump" />
-                <space />
-                <label text="Tree stump left after a cut or fallen tree." pl.text="Pień drzewa pozostawiony po ściętym lub przewalonym drzewie." de.text="Baumstumpf, der nach dem Fällen oder Umstürzen eines Baumes zurückbleibt." />
-                <space />
-                <reference ref="circumference" />
-            </item>
-            <item name="Tree" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" type="node" preset_name_label="true">
+            <item name="Tree" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-leafless.svg" type="node" preset_name_label="true">
                 <link wiki="Tag:natural=tree" />
                 <key key="natural" value="tree" />
                 <space />
@@ -13523,40 +13543,98 @@
                 <check key="dead" text="Dead tree" pl.text="Martwe drzewo" de.text="Toter Baum" disable_off="true" />
                 <preset_link preset_name="Species Wiki" />
             </item>
-            <item name="Tree Row" icon="presets/landmark/tree_row.svg" type="way" preset_name_label="true">
-                <link wiki="Tag:natural=tree_row" />
-                <key key="natural" value="tree_row" />
+            <item name="Broadleaved Tree" pl.name="Drzewo liściaste" de.name="Blätterbaum" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-broadleaved.svg" type="node" preset_name_label="true">
+                <link wiki="Tag:natural=tree" />
+                <key key="natural" value="tree" />
+                <key key="leaf_type" value="broadleaved" />
                 <space />
-                <label text="A line of trees." />
+                <label text="A single tree." />
                 <space />
-                <reference ref="leaf" />
+                <reference ref="leaf_cycle" />
+                <combo key="denotation" text="Denotation" values_searchable="true" values_context="tree denotation">
+                    <list_entry value="landmark" short_description="Trees remarkable due to its size or prominent location, usually visible from great distances and useful for navigation."/>
+                    <list_entry value="natural_monument" short_description="Especially old tree, often with a particular shape. Usually protected for its uniqueness."/>
+                    <list_entry value="avenue" short_description="Trees aligned along a road."/>
+                    <list_entry value="urban" short_description="Trees found within settlements, e.g. in parks or spread through residential areas."/>
+                    <list_entry value="agricultural" short_description="Trees in agricultural use."/>
+                    <list_entry value="memorial" pl.name="Upamiętnienie" de.name="Gedenkbaum" short_description="Trees planted in memory of someone or something." pl.short_description="Drzewa posadzone w pamięci kogoś lub czegoś." de.short_description="Bäume, die zum Gedenken an jemanden oder etwas gepflanzt wurden." />
+                </combo>
                 <space />
                 <reference ref="genus_species_taxon" />
                 <space />
                 <reference ref="height" />
+                <reference ref="diameter_crown" />
+                <reference ref="circumference" />
+                <space />
+                <reference ref="name_alt_old" />
+                <text key="start_date" text="Start of growth" pl.text="Początek rozwoju drzewa" de.text="Datum der Pflanzung" />
+                <check key="dead" text="Dead tree" pl.text="Martwe drzewo" de.text="Toter Baum" disable_off="true" />
                 <preset_link preset_name="Species Wiki" />
             </item>
-            <item name="Shrubbery" icon="presets/landmark/shrubbery.svg" type="closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:natural=shrubbery" />
-                <key key="natural" value="shrubbery" />
+            <item name="Needleleaved Tree" pl.name="Drzewo iglaste" de.name="Nadelbaum" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-needleleaved.svg" type="node" preset_name_label="true">
+                <link wiki="Tag:natural=tree" />
+                <key key="natural" value="tree" />
+                <key key="leaf_type" value="needleleaved" />
                 <space />
-                <label text="An area of shrubbery that is actively maintained or pruned by humans." />
+                <label text="A single tree." />
                 <space />
-                <combo key="shrubbery:density" text="Effective density" values_searchable="true" values_sort="false">
-                    <list_entry value="sparse" icon="presets/landmark/shrubbery/shrubbery_density_sparse.svg" short_description="Sparsely planted shrubbery. Generally speaking able-bodied persons could walk through them (although this is usually not desirable)." />
-                    <list_entry value="medium" icon="presets/landmark/shrubbery/shrubbery_density_medium.svg" short_description="Shrubbery with a medium density. Able-bodied persons might be able to barge through it, but it takes some effort and might result in scratches or soiled clothing." />
-                    <list_entry value="dense" icon="presets/landmark/shrubbery/shrubbery_density_dense.svg" short_description="Densely planted shrubbery. Effectively impassible without damaging the shrubbery (which at this point often acts as a hedge) and getting your clothes torn." />
+                <reference ref="leaf_cycle" />
+                <combo key="denotation" text="Denotation" values_searchable="true" values_context="tree denotation">
+                    <list_entry value="landmark" short_description="Trees remarkable due to its size or prominent location, usually visible from great distances and useful for navigation."/>
+                    <list_entry value="natural_monument" short_description="Especially old tree, often with a particular shape. Usually protected for its uniqueness."/>
+                    <list_entry value="avenue" short_description="Trees aligned along a road."/>
+                    <list_entry value="urban" short_description="Trees found within settlements, e.g. in parks or spread through residential areas."/>
+                    <list_entry value="agricultural" short_description="Trees in agricultural use."/>
+                    <list_entry value="memorial" pl.name="Upamiętnienie" de.name="Gedenkbaum" short_description="Trees planted in memory of someone or something." pl.short_description="Drzewa posadzone w pamięci kogoś lub czegoś." de.short_description="Bäume, die zum Gedenken an jemanden oder etwas gepflanzt wurden." />
                 </combo>
-                <text key="height" text="(Average) height" />
-                <text key="shrubbery:shape" text="Shape (useful for hedges etc.)" />
-                <space />
-                <reference ref="leaf" />
                 <space />
                 <reference ref="genus_species_taxon" />
+                <space />
+                <reference ref="height" />
+                <reference ref="diameter_crown" />
+                <reference ref="circumference" />
+                <space />
+                <reference ref="name_alt_old" />
+                <text key="start_date" text="Start of growth" pl.text="Początek rozwoju drzewa" de.text="Datum der Pflanzung" />
+                <check key="dead" text="Dead tree" pl.text="Martwe drzewo" de.text="Toter Baum" disable_off="true" />
                 <preset_link preset_name="Species Wiki" />
-                <preset_link preset_name="Shrub" text="Similar but different tags:" />
+            </item>
+            <item name="Tree Stump" pl.name="Pień drzewa" de.name="Baumstumpf" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-stump.svg" type="node" preset_name_label="true">
+                <link wiki="Tag:natural=tree_stump" />
+                <key key="natural" value="tree_stump" />
+                <key key="dead" value="yes" />
+                <space />
+                <label text="Tree stump left after a cut or fallen tree." pl.text="Pień drzewa pozostawiony po ściętym lub przewalonym drzewie." de.text="Baumstumpf, der nach dem Fällen oder Umstürzen eines Baumes zurückbleibt." />
+                <space />
+                <reference ref="height" />
+                <reference ref="circumference" />
+            </item>
+            <item name="Shrub" icon="presets/landmark/shrub.svg" type="node" preset_name_label="true">
+                <link wiki="Tag:natural=shrub" />
+                <key key="natural" value="shrub" />
+                <space />
+                <label text="A single shrub." />
+                <space />
+                <reference ref="genus_species_taxon" />
+                <space />
+                <reference ref="height" />
+                <space />
+                <reference ref="name_alt_old" />
+                <reference ref="start_date" />
+                <preset_link preset_name="Species Wiki" />
+                <preset_link preset_name="Shrubbery" text="Similar but different tags:" />
             </item>
             <separator />
+            <item name="Grassland" icon="presets/landuse/meadow.svg" type="closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:natural=grassland" />
+                <key key="natural" value="grassland" />
+                <space />
+                <label text="Where vegetation is dominated by grasses (Poaceae) and other herbaceous (non-woody) plants." />
+                <label text="Excludes cultivated areas and wetlands." />
+                <space />
+                <reference ref="name_alt_old" />
+                <combo key="grassland" text="Type" values="pampas,prairie,puszta,savanna,steppe,veld" />
+            </item>
             <item name="Scrub" icon="presets/landuse/scrub.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:natural=scrub" />
                 <key key="natural" value="scrub" />
@@ -13589,28 +13667,11 @@
                 <space />
                 <combo key="cutline" text="Type" values="border,firebreak,hunting,loggingmachine,pipeline,piste,section" values_context="cutline" />
             </item>
-            <item name="Grassland" icon="presets/landuse/meadow.svg" type="closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:natural=grassland" />
-                <key key="natural" value="grassland" />
+            <item name="Sand" icon="presets/landuse/sand.svg" type="closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:natural=sand" />
+                <key key="natural" value="sand" />
                 <space />
-                <label text="Where vegetation is dominated by grasses (Poaceae) and other herbaceous (non-woody) plants." />
-                <label text="Excludes cultivated areas and wetlands." />
-                <space />
-                <reference ref="name_alt_old" />
-                <combo key="grassland" text="Type" values="pampas,prairie,puszta,savanna,steppe,veld" />
-            </item>
-            <item name="Nature Reserve" icon="presets/leisure/nature_reserve.svg" type="closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:leisure=nature_reserve" />
-                <key key="leisure" value="nature_reserve" />
-                <space />
-                <reference ref="name_alt_old" />
-            </item>
-            <separator />
-            <item name="Scree" icon="presets/landuse/scree.svg" type="closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:natural=scree" />
-                <label text="An accumulation of loose angular rocks." />
-                <key key="natural" value="scree" />
-                <space />
+                <label text="Large area covered with sand." />
                 <space />
                 <reference ref="name_alt_old" />
             </item>
@@ -13618,6 +13679,14 @@
                 <link wiki="Tag:natural=shingle" />
                 <label text="An accumulation of loose rounded rocks on a beach or riverbed." />
                 <key key="natural" value="shingle" />
+                <space />
+                <space />
+                <reference ref="name_alt_old" />
+            </item>
+            <item name="Scree" icon="presets/landuse/scree.svg" type="closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:natural=scree" />
+                <label text="An accumulation of loose angular rocks." />
+                <key key="natural" value="scree" />
                 <space />
                 <space />
                 <reference ref="name_alt_old" />
@@ -13640,35 +13709,7 @@
                 <reference ref="name_alt_old" />
                 <reference ref="managed" />
             </item>
-            <item name="Sand" icon="presets/landuse/sand.svg" type="closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:natural=sand" />
-                <key key="natural" value="sand" />
-                <space />
-                <label text="Large area covered with sand." />
-                <space />
-                <reference ref="name_alt_old" />
-            </item>
-            <item name="Bare Rock" type="closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:natural=bare_rock" />
-                <key key="natural" value="bare_rock" />
-                <space />
-                <label text="For areas of solid visible rock that is sparsely vegetated or not vegetated at all." />
-                <space />
-                <reference ref="name_alt_old" />
-            </item>
-            <item name="Rock" icon="presets/misc/rock.svg" type="node,closedway" preset_name_label="true">
-                <link wiki="Tag:natural=rock" />
-                <key key="natural" value="rock" />
-                <space />
-                <label text="A notable rock or group of rocks, with at least one of them firmly attached to the underlying bedrock." />
-                <space />
-                <reference ref="height" />
-                <reference ref="length" />
-                <reference ref="width" />
-                <reference ref="circumference" />
-                <reference ref="attraction_tick" />
-                <preset_link preset_name="Object Wiki" />
-            </item>
+            <separator />
             <item name="Stone" icon="presets/misc/stone.svg" type="node,closedway" preset_name_label="true">
                 <link wiki="Tag:natural=stone" />
                 <key key="natural" value="stone" />
@@ -13684,6 +13725,34 @@
                 <reference ref="width" />
                 <reference ref="circumference" />
                 <preset_link preset_name="Object Wiki" />
+            </item>
+            <item name="Rock" icon="presets/misc/rock.svg" type="node,closedway" preset_name_label="true">
+                <link wiki="Tag:natural=rock" />
+                <key key="natural" value="rock" />
+                <space />
+                <label text="A notable rock or group of rocks, with at least one of them firmly attached to the underlying bedrock." />
+                <space />
+                <reference ref="height" />
+                <reference ref="length" />
+                <reference ref="width" />
+                <reference ref="circumference" />
+                <reference ref="attraction_tick" />
+                <preset_link preset_name="Object Wiki" />
+            </item>
+            <item name="Bare Rock" type="closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:natural=bare_rock" />
+                <key key="natural" value="bare_rock" />
+                <space />
+                <label text="For areas of solid visible rock that is sparsely vegetated or not vegetated at all." />
+                <space />
+                <reference ref="name_alt_old" />
+            </item>
+            <separator />
+            <item name="Nature Reserve" icon="presets/leisure/nature_reserve.svg" type="closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:leisure=nature_reserve" />
+                <key key="leisure" value="nature_reserve" />
+                <space />
+                <reference ref="name_alt_old" />
             </item>
         </group>
         <group name="Land use" icon="presets/landuse/farmland.svg">
@@ -13762,6 +13831,12 @@
                 <space />
                 <reference ref="name" />
             </item>
+            <item name="Grass" icon="presets/landuse/meadow.svg" type="closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:landuse=grass" />
+                <key key="landuse" value="grass" />
+                <space />
+                <reference ref="name" />
+            </item>
             <item name="Flowerbed" icon="presets/landuse/flowerbed.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:landuse=flowerbed" />
                 <key key="landuse" value="flowerbed" />
@@ -13781,6 +13856,26 @@
                     <check key="barrier" value_on="planter" text="Planter barrier" disable_off="true" />
                 </optional>
             </item>
+            <item name="Shrubbery" icon="presets/landmark/shrubbery.svg" type="closedway,multipolygon" preset_name_label="true">
+                <link wiki="Tag:natural=shrubbery" />
+                <key key="natural" value="shrubbery" />
+                <space />
+                <label text="An area of shrubbery that is actively maintained or pruned by humans." />
+                <space />
+                <combo key="shrubbery:density" text="Effective density" values_searchable="true" values_sort="false">
+                    <list_entry value="sparse" icon="presets/landmark/shrubbery/shrubbery_density_sparse.svg" short_description="Sparsely planted shrubbery. Generally speaking able-bodied persons could walk through them (although this is usually not desirable)." />
+                    <list_entry value="medium" icon="presets/landmark/shrubbery/shrubbery_density_medium.svg" short_description="Shrubbery with a medium density. Able-bodied persons might be able to barge through it, but it takes some effort and might result in scratches or soiled clothing." />
+                    <list_entry value="dense" icon="presets/landmark/shrubbery/shrubbery_density_dense.svg" short_description="Densely planted shrubbery. Effectively impassible without damaging the shrubbery (which at this point often acts as a hedge) and getting your clothes torn." />
+                </combo>
+                <text key="height" text="(Average) height" />
+                <text key="shrubbery:shape" text="Shape (useful for hedges etc.)" />
+                <space />
+                <reference ref="leaf" />
+                <space />
+                <reference ref="genus_species_taxon" />
+                <preset_link preset_name="Species Wiki" />
+                <preset_link preset_name="Shrub" text="Similar but different tags:" />
+            </item>
             <item name="Garden" icon="presets/leisure/garden.svg" type="node,closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:leisure=garden" />
                 <key key="leisure" value="garden" />
@@ -13792,12 +13887,6 @@
                     <reference ref="POI_access" />
                 </optional>
                 <preset_link preset_name="Flowerbed" text="Similar but different tags:" />
-            </item>
-            <item name="Grass" icon="presets/landuse/meadow.svg" type="closedway,multipolygon" preset_name_label="true">
-                <link wiki="Tag:landuse=grass" />
-                <key key="landuse" value="grass" />
-                <space />
-                <reference ref="name" />
             </item>
             <item name="Village Green" icon="presets/leisure/common.svg" type="closedway,multipolygon" preset_name_label="true">
                 <link wiki="Tag:landuse=village_green" />
