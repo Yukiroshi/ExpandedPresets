@@ -13516,7 +13516,7 @@
                 <reference ref="height" />
                 <preset_link preset_name="Species Wiki" />
             </item>
-            <item name="Tree" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-leafless.svg" type="node" preset_name_label="true">
+            <item name="Tree" icon="https://raw.githubusercontent.com/Yukiroshi/MakiMaki/refs/heads/main/icons/tree-leafless.svg" type="node" preset_name_label="true" match_expression="natural=tree -(leaf_type=broadleaved | needleleaved)">
                 <link wiki="Tag:natural=tree" />
                 <key key="natural" value="tree" />
                 <space />
